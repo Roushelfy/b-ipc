@@ -1,0 +1,3673 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504pt" height="133.2pt" viewBox="0 0 504 133.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 133.2 
+L 504 133.2 
+L 504 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.664928 107.604682 
+L 165.355229 107.604682 
+L 165.355229 39.920673 
+L 29.664928 39.920673 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 34.299584 107.604682 
+L 34.299584 39.920673 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="ma7c07ad9a3" d="M 0 0 
+L 0 2.5 
+" style="stroke: #4d4d4d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="34.299584" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 1 -->
+      <g style="fill: #4d4d4d" transform="translate(32.788334 118.141479) scale(0.065 -0.065)">
+       <defs>
+        <path id="LinBiolinumO-31" d="M 2086 1210 
+L 2086 2835 
+C 2086 3526 2125 3782 2138 3872 
+C 2138 3904 2118 3904 2093 3904 
+C 1677 3770 1190 3520 691 3366 
+L 730 3181 
+C 1018 3213 1331 3283 1459 3283 
+C 1574 3283 1574 3027 1574 2797 
+L 1574 1210 
+C 1574 710 1568 365 1523 0 
+L 1530 -19 
+C 1530 -19 1709 0 1824 0 
+C 1952 0 2131 -19 2131 -19 
+L 2144 0 
+C 2099 384 2086 704 2086 1210 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#LinBiolinumO-31"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 70.326778 107.604682 
+L 70.326778 39.920673 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="70.326778" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 16 -->
+      <g style="fill: #4d4d4d" transform="translate(67.304278 118.141479) scale(0.065 -0.065)">
+       <defs>
+        <path id="LinBiolinumO-36" d="M 813 1773 
+C 1062 2029 1318 2035 1459 2035 
+C 2106 2035 2202 1421 2202 1107 
+C 2202 403 1939 173 1632 173 
+C 1293 173 806 397 806 1536 
+C 806 1600 806 1709 813 1773 
+z
+M 2560 3731 
+L 2541 3910 
+C 1882 3872 1414 3693 979 3251 
+C 512 2784 294 2176 294 1555 
+C 294 211 1069 -58 1562 -58 
+C 2496 -58 2765 691 2765 1152 
+C 2765 1459 2592 2291 1594 2291 
+C 1338 2291 979 2150 826 1958 
+C 896 2502 1126 2957 1434 3258 
+C 1760 3571 2118 3686 2560 3731 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 106.353972 107.604682 
+L 106.353972 39.920673 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="106.353972" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 256 -->
+      <g style="fill: #4d4d4d" transform="translate(101.820222 118.141479) scale(0.065 -0.065)">
+       <defs>
+        <path id="LinBiolinumO-32" d="M 1421 3539 
+C 1754 3539 2093 3232 2093 2778 
+C 2093 2515 2016 2176 1850 1926 
+C 1395 1242 659 595 346 301 
+C 339 275 333 250 333 218 
+C 333 122 365 19 397 -32 
+C 870 -19 1146 0 1613 0 
+C 2074 0 2266 -13 2720 -32 
+C 2714 32 2701 109 2701 179 
+C 2701 282 2707 378 2733 480 
+C 2374 448 2176 429 1562 429 
+C 1338 429 1216 429 1037 416 
+C 1037 422 1030 435 1030 448 
+C 1030 506 1101 570 1146 621 
+C 1459 922 1760 1210 2182 1779 
+C 2419 2093 2643 2502 2643 2867 
+C 2643 3475 2234 3904 1523 3904 
+C 941 3904 563 3578 422 3386 
+L 557 2944 
+L 640 2938 
+C 730 3130 762 3258 928 3392 
+C 1056 3494 1242 3539 1421 3539 
+z
+" transform="scale(0.015625)"/>
+        <path id="LinBiolinumO-35" d="M 1293 -64 
+C 2054 -64 2598 499 2598 1254 
+C 2598 1875 2182 2432 1466 2432 
+C 1203 2432 909 2387 768 2336 
+L 902 3469 
+C 1139 3437 1414 3411 1715 3411 
+C 1907 3411 2125 3418 2387 3450 
+L 2490 3885 
+L 2445 3904 
+C 2080 3859 1734 3840 1395 3840 
+C 1158 3840 883 3859 666 3878 
+L 461 1990 
+L 506 1978 
+C 755 2080 998 2176 1299 2176 
+C 1715 2176 2035 1843 2035 1146 
+C 2035 557 1741 192 1306 192 
+C 826 192 742 448 531 832 
+L 442 826 
+L 301 314 
+L 326 294 
+C 486 154 806 -64 1293 -64 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#LinBiolinumO-32"/>
+       <use xlink:href="#LinBiolinumO-35" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 142.381166 107.604682 
+L 142.381166 39.920673 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="142.381166" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 4K -->
+      <g style="fill: #4d4d4d" transform="translate(138.825463 118.141479) scale(0.065 -0.065)">
+       <defs>
+        <path id="LinBiolinumO-34" d="M 1830 947 
+C 1830 454 1818 326 1779 0 
+L 1786 -19 
+C 1786 -19 1984 0 2086 0 
+C 2189 0 2298 -19 2355 -19 
+C 2362 -19 2368 -6 2368 0 
+C 2342 371 2330 576 2330 947 
+L 2650 947 
+C 2739 947 2835 1094 2835 1165 
+C 2835 1222 2803 1267 2739 1267 
+L 2330 1267 
+L 2330 2893 
+C 2330 3104 2336 3546 2368 3840 
+C 2368 3853 2362 3866 2355 3866 
+C 2298 3866 2202 3840 2106 3840 
+C 2003 3840 1888 3866 1888 3866 
+C 1888 3866 1862 3846 1862 3840 
+C 1472 3302 550 1894 218 1325 
+C 154 1210 134 1139 134 1075 
+C 134 979 282 947 512 947 
+L 1830 947 
+z
+M 1830 3277 
+L 1830 1267 
+L 531 1267 
+L 1830 3277 
+z
+" transform="scale(0.015625)"/>
+        <path id="LinBiolinumO-4b" d="M 666 2848 
+L 666 1280 
+C 666 800 653 346 602 0 
+L 614 -19 
+C 691 -6 864 0 941 0 
+C 1018 0 1190 -6 1267 -19 
+L 1280 0 
+C 1229 365 1216 800 1216 1280 
+L 1216 2099 
+C 1248 2099 1306 2086 1338 2061 
+C 1600 1798 2515 691 3091 -19 
+C 3200 0 3379 0 3488 0 
+C 3610 0 3763 0 3885 -19 
+L 1875 2253 
+L 1875 2266 
+C 2310 2771 3258 3654 3821 4147 
+C 3718 4128 3590 4128 3494 4128 
+C 3411 4128 3264 4128 3181 4147 
+C 2611 3494 1920 2752 1357 2259 
+C 1312 2214 1248 2202 1216 2202 
+L 1216 2848 
+C 1216 3328 1229 3789 1280 4128 
+L 1267 4147 
+C 1190 4134 1018 4128 941 4128 
+C 864 4128 691 4134 614 4147 
+L 602 4128 
+C 653 3763 666 3328 666 2848 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#LinBiolinumO-34"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_5">
+     <!-- Batch size $B$ (total resident environments) -->
+     <g transform="translate(37.065078 128.55476) scale(0.07 -0.07)">
+      <defs>
+       <path id="LinBiolinumO-42" d="M 1216 3578 
+C 1216 3789 1280 3872 1798 3872 
+C 2157 3872 2611 3731 2611 3078 
+C 2611 2534 2246 2374 1715 2374 
+L 1216 2374 
+L 1216 3578 
+z
+M 1216 2099 
+L 1811 2099 
+C 2560 2099 2912 1632 2912 1056 
+C 2912 608 2758 256 1837 256 
+C 1389 256 1216 352 1216 563 
+L 1216 2099 
+z
+M 941 4128 
+C 723 4128 614 4147 614 4147 
+L 602 4128 
+C 653 3763 666 3328 666 2848 
+L 666 1280 
+C 666 800 653 346 602 0 
+L 608 -19 
+C 608 -19 717 0 941 0 
+C 1338 0 1389 -19 1958 -19 
+C 3232 -19 3546 627 3546 1178 
+C 3546 1792 3130 2144 2573 2304 
+C 2899 2464 3168 2803 3168 3155 
+C 3168 3584 2944 4147 1754 4147 
+C 1530 4147 1261 4128 941 4128 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-61" d="M 1984 1440 
+L 1958 678 
+C 1958 595 1920 550 1869 512 
+C 1690 378 1472 262 1280 262 
+C 992 262 806 454 806 653 
+C 806 941 941 1158 1440 1293 
+L 1984 1440 
+z
+M 1984 307 
+C 2054 51 2246 -64 2483 -64 
+C 2643 -64 2842 -26 2989 134 
+L 2944 288 
+C 2874 262 2816 256 2771 256 
+C 2707 256 2624 269 2579 307 
+C 2515 365 2477 518 2477 806 
+C 2477 992 2496 1702 2496 1773 
+C 2496 2637 1926 2810 1440 2810 
+C 954 2810 659 2573 499 2438 
+L 480 2413 
+L 589 1984 
+L 672 1978 
+C 851 2266 1069 2522 1376 2522 
+C 1606 2522 1990 2490 1990 1766 
+C 1990 1722 1965 1696 1946 1690 
+L 1350 1555 
+C 698 1408 288 1062 288 627 
+C 288 154 614 -64 1088 -64 
+C 1440 -64 1619 19 1958 307 
+L 1984 307 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-74" d="M 608 2746 
+C 474 2746 339 2746 262 2758 
+C 218 2650 179 2592 122 2496 
+L 154 2451 
+C 262 2458 461 2458 608 2464 
+L 608 1587 
+C 608 1203 589 742 589 550 
+C 589 134 858 -64 1152 -64 
+C 1421 -64 1626 0 1894 173 
+L 1811 326 
+C 1619 262 1472 256 1312 282 
+C 1158 301 1101 454 1101 806 
+C 1101 998 1120 1274 1120 1658 
+L 1120 2464 
+L 1363 2464 
+C 1517 2464 1734 2458 1824 2451 
+C 1843 2554 1862 2618 1901 2714 
+L 1869 2758 
+C 1754 2752 1568 2746 1421 2746 
+L 1120 2746 
+C 1120 3219 1120 3309 1152 3680 
+C 1152 3725 1133 3744 1094 3744 
+C 928 3680 851 3610 646 3584 
+L 634 3565 
+C 621 3341 608 3117 608 2746 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-63" d="M 1600 2554 
+C 1843 2554 2067 2368 2240 2080 
+L 2323 2086 
+L 2470 2611 
+L 2458 2630 
+C 2259 2733 1926 2810 1606 2810 
+C 941 2810 243 2266 243 1395 
+C 243 499 749 -64 1530 -64 
+C 1914 -64 2214 64 2470 390 
+L 2349 525 
+L 2323 525 
+C 2080 307 1875 256 1638 256 
+C 1171 256 806 678 806 1427 
+C 806 2131 1178 2554 1600 2554 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-68" d="M 1088 2253 
+L 1088 3206 
+C 1088 3680 1114 4006 1146 4403 
+C 1146 4448 1126 4467 1088 4467 
+C 922 4403 787 4358 531 4339 
+L 518 4320 
+C 563 4045 576 3565 576 3078 
+L 576 1152 
+C 576 672 563 358 518 0 
+L 531 -19 
+C 608 -6 755 0 832 0 
+C 909 0 1056 -6 1133 -19 
+L 1146 0 
+C 1094 365 1088 666 1088 1152 
+L 1088 1901 
+C 1414 2285 1786 2426 2016 2426 
+C 2342 2426 2477 2298 2477 1779 
+L 2477 1152 
+C 2477 672 2470 339 2419 0 
+L 2432 -19 
+C 2509 -6 2656 0 2733 0 
+C 2810 0 2957 -6 3034 -19 
+L 3046 0 
+C 2995 365 2989 666 2989 1152 
+C 2989 1357 3002 1594 3002 1798 
+C 3002 2464 2784 2810 2208 2810 
+C 1965 2810 1510 2714 1101 2234 
+L 1088 2253 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-20" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-73" d="M 320 646 
+L 211 109 
+C 576 -19 934 -64 1178 -64 
+C 2061 -64 2266 461 2266 813 
+C 2266 1338 1850 1542 1395 1651 
+C 1152 1709 800 1830 800 2150 
+C 800 2413 1011 2554 1286 2554 
+C 1619 2554 1824 2291 1971 2118 
+L 2061 2125 
+L 2189 2598 
+L 2176 2618 
+C 1990 2714 1638 2810 1312 2810 
+C 838 2810 346 2560 346 2029 
+C 346 1517 723 1344 1114 1242 
+C 1485 1139 1760 1037 1760 723 
+C 1760 384 1510 192 1171 192 
+C 864 192 595 403 416 653 
+L 320 646 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-69" d="M 512 3821 
+C 512 3648 666 3494 838 3494 
+C 1011 3494 1165 3648 1165 3821 
+C 1165 3994 1011 4147 838 4147 
+C 666 4147 512 3994 512 3821 
+z
+M 576 1504 
+L 576 1152 
+C 576 672 563 346 518 0 
+L 531 -19 
+C 608 -6 755 0 832 0 
+C 909 0 1056 -6 1133 -19 
+L 1146 0 
+C 1094 358 1088 666 1088 1152 
+L 1088 1606 
+C 1088 2086 1101 2317 1146 2707 
+C 1146 2765 1133 2771 1088 2771 
+C 941 2752 666 2752 531 2765 
+L 518 2746 
+C 557 2470 576 1984 576 1504 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-7a" d="M 864 288 
+L 2336 2477 
+C 2445 2637 2490 2701 2528 2746 
+C 2528 2771 2515 2784 2490 2784 
+C 2458 2784 2163 2746 1978 2746 
+L 672 2746 
+C 544 2746 410 2752 314 2765 
+L 301 2746 
+C 307 2662 314 2630 314 2573 
+C 314 2515 307 2458 301 2406 
+L 314 2387 
+C 314 2387 1037 2445 1773 2451 
+L 269 205 
+C 218 128 179 64 128 6 
+L 147 -19 
+C 147 -19 480 0 666 0 
+L 2112 0 
+C 2240 0 2374 -6 2470 -19 
+L 2483 0 
+C 2477 83 2470 115 2470 173 
+C 2470 230 2477 288 2483 339 
+L 2470 358 
+C 2470 358 1645 288 864 288 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-65" d="M 800 1747 
+C 909 2413 1325 2554 1530 2554 
+C 1779 2554 2067 2317 2067 1837 
+C 2067 1779 2042 1747 1978 1747 
+L 800 1747 
+z
+M 2509 666 
+C 2285 422 1984 314 1632 314 
+C 1408 314 1107 397 934 678 
+C 819 858 781 1114 781 1491 
+L 2522 1491 
+C 2592 1491 2637 1530 2637 1600 
+C 2637 2138 2374 2810 1530 2810 
+C 870 2810 218 2278 218 1338 
+C 218 973 288 614 506 358 
+C 723 90 1088 -64 1523 -64 
+C 1984 -64 2394 173 2637 506 
+L 2509 666 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumOI-42" d="M 1965 3578 
+C 2010 3789 2010 3866 2528 3866 
+C 2886 3866 3238 3738 3136 3078 
+C 3059 2573 2701 2374 2170 2374 
+L 1709 2374 
+L 1965 3578 
+z
+M 1651 2093 
+L 2208 2093 
+C 2957 2093 3085 1638 3008 1056 
+C 2944 595 2765 262 1862 262 
+C 1414 262 1280 352 1325 563 
+L 1651 2093 
+z
+M 1811 4128 
+C 1594 4128 1485 4147 1485 4147 
+L 1472 4128 
+C 1446 3763 1363 3328 1261 2848 
+L 928 1280 
+C 826 800 717 346 595 0 
+L 595 -19 
+C 595 -19 710 0 934 0 
+C 1318 0 1357 -19 1926 -19 
+C 3149 -19 3590 557 3667 1178 
+C 3744 1779 3411 2112 2886 2272 
+L 2867 2304 
+C 3251 2426 3661 2746 3706 3155 
+C 3763 3590 3731 4147 2541 4147 
+C 2317 4147 2093 4128 1811 4128 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-28" d="M 282 1613 
+C 282 1325 307 -154 1638 -1306 
+L 1786 -1197 
+C 1574 -954 813 -70 813 1613 
+C 813 3296 1581 4179 1786 4410 
+L 1638 4525 
+C 877 3872 282 2803 282 1613 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-6f" d="M 243 1312 
+C 243 544 749 -64 1600 -64 
+C 2445 -64 2957 531 2957 1370 
+C 2957 2240 2490 2810 1626 2810 
+C 787 2810 243 2221 243 1312 
+z
+M 1581 2554 
+C 2259 2554 2394 2029 2394 1254 
+C 2394 640 2086 192 1658 192 
+C 979 192 806 928 806 1421 
+C 806 1978 979 2554 1581 2554 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-6c" d="M 576 1280 
+C 576 800 563 339 518 0 
+L 531 -19 
+C 608 -6 755 0 832 0 
+C 909 0 1056 -6 1133 -19 
+L 1146 0 
+C 1094 365 1088 794 1088 1280 
+L 1088 3200 
+C 1088 3680 1114 3994 1146 4403 
+C 1146 4448 1126 4467 1088 4467 
+C 922 4403 787 4358 531 4339 
+L 518 4320 
+C 563 4045 576 3571 576 3085 
+L 576 1280 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-72" d="M 1069 2138 
+L 1069 2720 
+C 1069 2765 1056 2784 1030 2784 
+C 883 2752 653 2746 512 2765 
+L 499 2746 
+C 544 2464 557 1984 557 1504 
+L 557 1152 
+C 557 672 544 339 499 0 
+L 512 -19 
+C 589 -6 736 0 813 0 
+C 890 0 1037 -6 1114 -19 
+L 1126 0 
+C 1075 365 1069 666 1069 1152 
+L 1069 1485 
+C 1069 1754 1146 1907 1286 2118 
+C 1376 2259 1523 2342 1645 2342 
+C 1773 2342 1894 2330 1978 2253 
+L 2029 2266 
+L 2157 2739 
+L 2131 2765 
+C 2022 2797 2016 2810 1901 2810 
+C 1555 2810 1370 2611 1088 2125 
+L 1069 2138 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-64" d="M 2310 723 
+C 2074 422 1779 269 1523 269 
+C 1178 269 883 614 883 1414 
+C 883 2374 1389 2554 1702 2554 
+C 2003 2554 2157 2426 2310 2182 
+L 2310 723 
+z
+M 2310 371 
+L 2323 371 
+L 2355 0 
+C 2355 -13 2374 -19 2413 -19 
+C 2496 -13 2541 0 2630 0 
+C 2714 0 2835 -6 2918 -19 
+L 2931 0 
+C 2880 275 2822 749 2822 1229 
+L 2822 3200 
+C 2822 3674 2848 4006 2880 4403 
+C 2880 4448 2861 4467 2822 4467 
+C 2656 4403 2522 4358 2266 4339 
+L 2253 4320 
+C 2298 4045 2310 3571 2310 3085 
+L 2310 2669 
+C 2163 2752 1901 2810 1773 2810 
+C 934 2810 326 2234 326 1363 
+C 326 576 794 -64 1485 -64 
+C 1792 -64 2080 70 2310 371 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-6e" d="M 2944 1152 
+C 2944 1357 2957 1594 2957 1798 
+C 2957 2464 2739 2810 2163 2810 
+C 1920 2810 1466 2714 1056 2234 
+L 1043 2253 
+L 1043 2720 
+C 1037 2765 1030 2784 1005 2784 
+C 858 2752 627 2746 486 2765 
+L 474 2746 
+C 518 2464 531 1984 531 1504 
+L 531 1152 
+C 531 672 525 346 474 0 
+L 486 -19 
+C 563 -6 710 0 787 0 
+C 864 0 1011 -6 1088 -19 
+L 1101 0 
+C 1050 365 1043 666 1043 1152 
+L 1043 1901 
+C 1370 2285 1741 2426 1971 2426 
+C 2298 2426 2432 2298 2432 1779 
+L 2432 1152 
+C 2432 672 2419 339 2374 0 
+L 2387 -19 
+C 2464 -6 2611 0 2688 0 
+C 2765 0 2912 -6 2989 -19 
+L 3002 0 
+C 2950 365 2944 666 2944 1152 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-76" d="M 1293 -19 
+C 1357 0 1427 0 1491 0 
+C 1555 0 1626 0 1683 -19 
+C 2016 915 2413 1824 2829 2765 
+C 2771 2746 2650 2746 2586 2746 
+C 2522 2746 2426 2746 2368 2765 
+C 2106 2035 1882 1203 1587 576 
+L 1574 576 
+C 1254 1306 1050 2029 819 2765 
+C 736 2746 589 2746 499 2746 
+C 397 2746 230 2746 128 2765 
+C 557 1824 934 915 1293 -19 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-6d" d="M 1037 2253 
+L 1037 2720 
+C 1037 2765 1024 2784 998 2784 
+C 851 2752 621 2746 480 2765 
+L 467 2746 
+C 512 2464 525 1984 525 1504 
+L 525 1152 
+C 525 672 518 346 467 0 
+L 480 -19 
+C 557 -6 704 0 781 0 
+C 858 0 1005 -6 1082 -19 
+L 1094 0 
+C 1043 365 1037 666 1037 1152 
+L 1037 1926 
+C 1338 2234 1696 2426 1920 2426 
+C 2163 2426 2342 2285 2342 1856 
+L 2342 1152 
+C 2342 672 2336 346 2285 0 
+L 2298 -19 
+C 2374 -6 2522 0 2598 0 
+C 2675 0 2822 -6 2899 -19 
+L 2912 0 
+C 2861 365 2854 666 2854 1152 
+L 2854 1798 
+C 2854 1888 2854 1965 2848 2042 
+C 3155 2381 3411 2426 3661 2426 
+C 4006 2426 4173 2285 4173 1856 
+L 4173 1152 
+C 4173 672 4166 346 4115 0 
+L 4128 -19 
+C 4205 -6 4352 0 4429 0 
+C 4506 0 4653 -6 4730 -19 
+L 4742 0 
+C 4691 365 4685 666 4685 1152 
+L 4685 1792 
+C 4685 2362 4582 2810 3891 2810 
+C 3546 2810 3174 2688 2810 2304 
+C 2752 2611 2490 2810 2131 2810 
+C 1734 2810 1357 2554 1056 2234 
+L 1037 2253 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-29" d="M 1638 1613 
+C 1638 1901 1613 3379 282 4531 
+L 134 4422 
+C 346 4179 1107 3296 1107 1613 
+C 1107 -70 339 -954 134 -1184 
+L 282 -1299 
+C 1043 -646 1638 422 1638 1613 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#LinBiolinumO-42" transform="translate(0 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(61.599991 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(109.699982 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-63" transform="translate(143.699966 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-68" transform="translate(186.59996 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(241.499954 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(266.499939 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(306.09993 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-7a" transform="translate(332.099915 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(373.699905 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(418.999893 0.203125)"/>
+      <use xlink:href="#LinBiolinumOI-42" transform="translate(443.999878 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(503.199875 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-28" transform="translate(528.19986 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(558.199844 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(592.199829 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(642.199814 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(676.199799 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6c" transform="translate(724.299789 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(749.499786 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(774.499771 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(809.999756 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(855.299744 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(894.899734 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-64" transform="translate(920.899719 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(973.899704 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1019.199692 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1073.099686 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(1107.09967 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1132.099655 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1177.399643 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(1231.299637 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(1277.499634 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(1303.499619 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(1338.999603 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1388.999588 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6d" transform="translate(1442.899582 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1523.599564 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1568.899551 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1622.799545 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(1656.79953 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-29" transform="translate(1696.399521 0.203125)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <path d="M 29.664928 100.579558 
+L 165.355229 100.579558 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="ma658aebd3d" d="M 0 0 
+L -2.5 0 
+" style="stroke: #4d4d4d; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma658aebd3d" x="29.664928" y="100.579558" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 300 -->
+      <g style="fill: #4d4d4d" transform="translate(14.597428 102.847956) scale(0.065 -0.065)">
+       <defs>
+        <path id="LinBiolinumO-33" d="M 1338 186 
+C 832 186 762 378 589 749 
+L 493 742 
+L 352 262 
+L 371 243 
+C 538 102 813 -64 1325 -64 
+C 1869 -64 2726 307 2726 1152 
+C 2726 1658 2336 2016 1843 2061 
+L 1843 2093 
+C 2176 2170 2598 2541 2598 3072 
+C 2598 3533 2202 3904 1568 3904 
+C 1075 3904 717 3686 557 3546 
+L 538 3526 
+L 672 3117 
+L 768 3110 
+C 922 3469 1126 3654 1510 3654 
+C 1760 3654 2042 3392 2042 2976 
+C 2042 2694 1946 2490 1798 2349 
+C 1670 2227 1485 2170 1267 2170 
+C 1190 2170 1120 2176 1030 2189 
+L 1030 1907 
+C 1107 1920 1242 1920 1299 1920 
+C 1504 1920 1747 1862 1926 1715 
+C 2093 1574 2176 1350 2176 1101 
+C 2176 326 1568 186 1338 186 
+z
+" transform="scale(0.015625)"/>
+        <path id="LinBiolinumO-30" d="M 1491 3654 
+C 1600 3654 1702 3616 1773 3552 
+C 1971 3386 2144 2886 2144 2029 
+C 2144 1440 2125 1107 2035 781 
+C 1894 250 1581 186 1466 186 
+C 870 186 800 1280 800 1837 
+C 800 3418 1197 3654 1491 3654 
+z
+M 1459 -64 
+C 1952 -64 2694 480 2694 1978 
+C 2694 2976 2330 3469 2099 3680 
+C 1926 3840 1722 3904 1491 3904 
+C 851 3904 250 3110 250 1850 
+C 250 813 666 -64 1459 -64 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <path d="M 29.664928 86.087535 
+L 165.355229 86.087535 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="29.664928" y="86.087535" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 1K -->
+      <g style="fill: #4d4d4d" transform="translate(16.553521 88.355933) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <path d="M 29.664928 72.863719 
+L 165.355229 72.863719 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="29.664928" y="72.863719" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 3K -->
+      <g style="fill: #4d4d4d" transform="translate(16.553521 75.132117) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_15">
+      <path d="M 29.664928 58.371695 
+L 165.355229 58.371695 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="29.664928" y="58.371695" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- 10K -->
+      <g style="fill: #4d4d4d" transform="translate(13.531021 60.640094) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <path d="M 29.664928 45.14788 
+L 165.355229 45.14788 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="29.664928" y="45.14788" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 30K -->
+      <g style="fill: #4d4d4d" transform="translate(13.531021 47.416278) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_11">
+     <!-- Env-steps / s -->
+     <g transform="translate(7.886021 91.958303) rotate(-90) scale(0.07 -0.07)">
+      <defs>
+       <path id="LinBiolinumO-45" d="M 1216 1280 
+L 1216 2029 
+C 1523 2029 2202 2010 2643 1965 
+L 2662 1984 
+C 2650 2042 2643 2131 2643 2189 
+C 2643 2246 2650 2336 2662 2394 
+L 2643 2413 
+C 2266 2381 1971 2349 1216 2349 
+L 1216 2848 
+C 1216 2957 1222 3616 1267 3770 
+C 2125 3770 3008 3693 3008 3693 
+L 3021 3718 
+C 3014 3770 3008 3827 3008 3885 
+C 3008 3936 3014 4038 3021 4128 
+L 3008 4147 
+C 2906 4134 2758 4128 2624 4128 
+L 941 4128 
+C 723 4128 614 4147 614 4147 
+L 602 4128 
+C 653 3763 666 3328 666 2848 
+L 666 1280 
+C 666 800 653 346 602 0 
+L 608 -19 
+C 608 -19 717 0 941 0 
+L 2688 0 
+C 2822 0 2970 -6 3072 -19 
+L 3085 0 
+C 3078 90 3072 134 3072 198 
+C 3072 262 3078 358 3085 410 
+L 3072 435 
+C 3072 435 2125 358 1267 358 
+C 1222 512 1216 1171 1216 1280 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-2d" d="M 1754 1510 
+C 1837 1510 1926 1670 1926 1741 
+C 1926 1798 1901 1856 1837 1856 
+L 371 1856 
+C 294 1856 211 1722 211 1619 
+C 211 1562 250 1510 307 1510 
+L 1754 1510 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-70" d="M 1037 1882 
+C 1178 2221 1555 2515 1805 2515 
+C 2240 2515 2464 2118 2464 1395 
+C 2464 870 2317 192 1632 192 
+C 1530 192 1261 218 1037 480 
+L 1037 1882 
+z
+M 1037 2253 
+L 1037 2720 
+C 1037 2765 1024 2784 998 2784 
+C 851 2752 621 2746 480 2765 
+L 467 2746 
+C 512 2464 525 1984 525 1504 
+L 525 -205 
+C 525 -685 512 -1146 467 -1485 
+L 480 -1504 
+C 557 -1491 704 -1485 781 -1485 
+C 858 -1485 1005 -1491 1082 -1504 
+L 1094 -1485 
+C 1043 -1120 1037 -691 1037 -205 
+L 1037 77 
+C 1203 -13 1440 -64 1670 -64 
+C 2515 -64 3027 576 3027 1478 
+C 3027 2157 2630 2810 1914 2810 
+C 1664 2810 1344 2682 1050 2234 
+L 1037 2253 
+z
+" transform="scale(0.015625)"/>
+       <path id="LinBiolinumO-2f" d="M 1875 4134 
+L 1613 4134 
+L 96 -378 
+L 358 -378 
+L 1875 4134 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#LinBiolinumO-45"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(53.799988 0)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(107.699982 0)"/>
+      <use xlink:href="#LinBiolinumO-2d" transform="translate(153.899979 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(187.199966 0)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(226.799957 0)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(260.799942 0)"/>
+      <use xlink:href="#LinBiolinumO-70" transform="translate(306.09993 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(358.399918 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(397.999908 0)"/>
+      <use xlink:href="#LinBiolinumO-2f" transform="translate(422.999893 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(455.299881 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(480.299866 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 34.299584 102.315936 
+L 43.306383 94.346869 
+L 52.313181 87.63993 
+L 61.31998 83.517704 
+L 70.326778 77.752664 
+L 79.333577 71.274944 
+L 88.340375 65.48684 
+L 97.347174 62.236901 
+L 106.353972 56.413237 
+L 115.360771 52.420715 
+L 124.367569 49.205735 
+L 133.374368 46.854538 
+L 142.381166 45.321045 
+L 151.387965 45.468232 
+L 160.394763 45.972318 
+" style="fill: none; stroke-dasharray: 3.3,1.65; stroke-dashoffset: 0; stroke: #7fb2d9; stroke-width: 1.1"/>
+    <defs>
+     <path id="mcb9746c4eb" d="M 0 1.5 
+C 0.397805 1.5 0.77937 1.341951 1.06066 1.06066 
+C 1.341951 0.77937 1.5 0.397805 1.5 0 
+C 1.5 -0.397805 1.341951 -0.77937 1.06066 -1.06066 
+C 0.77937 -1.341951 0.397805 -1.5 0 -1.5 
+C -0.397805 -1.5 -0.77937 -1.341951 -1.06066 -1.06066 
+C -1.341951 -0.77937 -1.5 -0.397805 -1.5 0 
+C -1.5 0.397805 -1.341951 0.77937 -1.06066 1.06066 
+C -0.77937 1.341951 -0.397805 1.5 0 1.5 
+z
+" style="stroke: #7fb2d9"/>
+    </defs>
+    <g>
+     <use xlink:href="#mcb9746c4eb" x="34.299584" y="102.315936" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="43.306383" y="94.346869" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="52.313181" y="87.63993" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="61.31998" y="83.517704" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="70.326778" y="77.752664" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="79.333577" y="71.274944" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="88.340375" y="65.48684" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="97.347174" y="62.236901" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="106.353972" y="56.413237" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="115.360771" y="52.420715" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="124.367569" y="49.205735" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="133.374368" y="46.854538" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="142.381166" y="45.321045" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="151.387965" y="45.468232" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="160.394763" y="45.972318" style="fill: #ffffff; stroke: #7fb2d9"/>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 34.299584 102.507483 
+L 34.299584 102.292784 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 43.306383 94.50085 
+L 43.306383 94.322987 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 52.313181 87.7486 
+L 52.313181 87.630348 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 61.31998 83.62219 
+L 61.31998 83.489541 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 70.326778 77.822125 
+L 70.326778 77.727997 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 79.333577 71.368839 
+L 79.333577 71.187709 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 88.340375 65.681222 
+L 88.340375 65.445391 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 97.347174 62.285789 
+L 97.347174 62.207233 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 106.353972 56.415181 
+L 106.353972 56.38371 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 115.360771 52.421743 
+L 115.360771 52.405234 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 124.367569 49.206972 
+L 124.367569 49.204049 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 133.374368 46.864622 
+L 133.374368 46.851764 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 142.381166 45.347777 
+L 142.381166 45.315429 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 151.387965 45.468892 
+L 151.387965 45.465884 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 160.394763 45.974983 
+L 160.394763 45.970557 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 34.299584 104.483658 
+L 43.306383 97.471006 
+L 52.313181 91.132876 
+L 61.31998 85.977302 
+L 70.326778 81.31584 
+L 79.333577 77.676419 
+L 88.340375 74.594999 
+L 97.347174 73.93165 
+L 106.353972 74.701564 
+L 115.360771 76.72074 
+L 124.367569 79.566666 
+" style="fill: none; stroke: #d55e00; stroke-width: 1.1; stroke-linecap: square"/>
+    <defs>
+     <path id="m3518633be5" d="M -1.7 1.7 
+L 1.7 1.7 
+L 1.7 -1.7 
+L -1.7 -1.7 
+z
+" style="stroke: #d55e00; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m3518633be5" x="34.299584" y="104.483658" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="43.306383" y="97.471006" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="52.313181" y="91.132876" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="61.31998" y="85.977302" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="70.326778" y="81.31584" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="79.333577" y="77.676419" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="88.340375" y="74.594999" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="97.347174" y="73.93165" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="106.353972" y="74.701564" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="115.360771" y="76.72074" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="124.367569" y="79.566666" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 34.299584 104.528136 
+L 34.299584 104.455943 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 43.306383 97.511361 
+L 43.306383 97.467907 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 52.313181 91.176886 
+L 52.313181 91.125556 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 61.31998 86.15513 
+L 61.31998 85.799712 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 70.326778 81.32394 
+L 70.326778 81.248013 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 79.333577 77.716583 
+L 79.333577 77.598869 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 88.340375 74.597316 
+L 88.340375 74.572319 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 97.347174 74.004654 
+L 97.347174 73.87915 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 106.353972 74.828432 
+L 106.353972 74.667957 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 115.360771 76.738996 
+L 115.360771 76.70969 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 124.367569 79.597516 
+L 124.367569 79.481541 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 34.299584 101.235038 
+L 34.299584 101.226567 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 43.306383 93.500009 
+L 43.306383 93.477747 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 52.313181 86.085127 
+L 52.313181 86.070695 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 61.31998 82.080539 
+L 61.31998 82.073638 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 70.326778 75.832822 
+L 70.326778 75.822044 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 79.333577 69.076444 
+L 79.333577 69.065903 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 88.340375 62.491652 
+L 88.340375 62.482164 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 97.347174 58.385666 
+L 97.347174 58.380365 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 106.353972 52.366874 
+L 106.353972 52.358544 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 115.360771 48.466075 
+L 115.360771 48.436036 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 124.367569 45.486376 
+L 124.367569 45.483282 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 133.374368 43.760283 
+L 133.374368 43.753956 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 142.381166 43.00071 
+L 142.381166 42.997219 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 151.387965 43.697698 
+L 151.387965 43.6972 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 160.394763 44.548455 
+L 160.394763 44.547157 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 137.74651 68.547232 
+L 145.790344 68.547232 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke-dasharray: 0.6,0.6; stroke-dashoffset: 0; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 29.664928 107.604682 
+L 29.664928 39.920673 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 29.664928 107.604682 
+L 165.355229 107.604682 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 34.299584 101.235038 
+L 43.306383 93.488873 
+L 52.313181 86.079112 
+L 61.31998 82.078814 
+L 70.326778 75.827175 
+L 79.333577 69.066489 
+L 88.340375 62.485721 
+L 97.347174 58.383136 
+L 106.353972 52.364389 
+L 115.360771 48.459998 
+L 124.367569 45.484231 
+L 133.374368 43.758603 
+L 142.381166 42.999468 
+L 151.387965 43.697271 
+L 160.394763 44.548379 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: square"/>
+    <defs>
+     <path id="m3242ed37f8" d="M 0 1.7 
+C 0.450845 1.7 0.883286 1.520877 1.202082 1.202082 
+C 1.520877 0.883286 1.7 0.450845 1.7 0 
+C 1.7 -0.450845 1.520877 -0.883286 1.202082 -1.202082 
+C 0.883286 -1.520877 0.450845 -1.7 0 -1.7 
+C -0.450845 -1.7 -0.883286 -1.520877 -1.202082 -1.202082 
+C -1.520877 -0.883286 -1.7 -0.450845 -1.7 0 
+C -1.7 0.450845 -1.520877 0.883286 -1.202082 1.202082 
+C -0.883286 1.520877 -0.450845 1.7 0 1.7 
+z
+" style="stroke: #0072b2"/>
+    </defs>
+    <g>
+     <use xlink:href="#m3242ed37f8" x="34.299584" y="101.235038" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="43.306383" y="93.488873" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="52.313181" y="86.079112" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="61.31998" y="82.078814" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="70.326778" y="75.827175" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="79.333577" y="69.066489" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="88.340375" y="62.485721" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="97.347174" y="58.383136" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="106.353972" y="52.364389" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="115.360771" y="48.459998" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="124.367569" y="45.484231" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="133.374368" y="43.758603" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="142.381166" y="42.999468" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="151.387965" y="43.697271" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="160.394763" y="44.548379" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 142.381166 66.376354 
+Q 142.381166 55.023321 142.381166 43.670288 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 143.781166 63.576354 
+L 142.381166 66.376354 
+L 140.981166 63.576354 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 140.981166 46.470288 
+L 142.381166 43.670288 
+L 143.781166 46.470288 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <!-- 8.4× -->
+    <g style="fill: #262626" transform="translate(145.280708 57.39374) scale(0.07 -0.07)">
+     <defs>
+      <path id="LinBiolinumOB-38" d="M 1670 3648 
+C 2029 3648 2163 3341 2163 3046 
+C 2163 2701 1939 2522 1779 2394 
+L 1594 2502 
+C 1325 2656 1184 2918 1184 3117 
+C 1184 3411 1338 3648 1670 3648 
+z
+M 2874 3098 
+C 2874 3590 2387 3904 1709 3904 
+C 941 3904 461 3501 461 2963 
+C 461 2605 646 2298 1030 2086 
+L 1146 2022 
+C 602 1734 262 1421 262 934 
+C 262 282 954 -64 1613 -64 
+C 1926 -64 2362 0 2579 141 
+C 2918 365 3059 672 3059 1030 
+C 3059 1402 2810 1798 2496 2016 
+L 2118 2240 
+C 2611 2445 2874 2688 2874 3098 
+z
+M 1626 192 
+C 1357 192 1062 467 1062 934 
+C 1062 1242 1101 1581 1485 1869 
+L 1760 1722 
+C 2131 1478 2246 1267 2246 902 
+C 2246 294 1952 192 1626 192 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-2e" d="M 346 307 
+C 416 38 525 -70 787 -128 
+L 813 -128 
+C 1043 -70 1165 45 1254 307 
+L 1254 339 
+C 1171 570 1050 691 813 774 
+L 787 774 
+C 544 678 429 550 346 339 
+L 346 307 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-34" d="M 1670 3187 
+L 1670 1338 
+L 486 1338 
+C 806 1875 1331 2726 1670 3187 
+z
+M 1670 1037 
+C 1670 627 1651 314 1606 0 
+L 1613 -19 
+C 1613 -19 1850 0 2061 0 
+C 2266 0 2522 -19 2522 -19 
+L 2534 0 
+C 2490 339 2470 627 2464 1037 
+L 3002 1037 
+C 3091 1037 3187 1158 3187 1235 
+C 3187 1299 3162 1338 3091 1338 
+L 2464 1338 
+C 2464 1338 2464 3795 2477 3891 
+L 2464 3904 
+C 2227 3885 1933 3891 1805 3904 
+C 1382 3283 678 2221 154 1427 
+C 141 1402 109 1363 109 1344 
+C 109 1318 192 1267 230 1197 
+L 326 1082 
+C 358 1050 384 1037 538 1037 
+L 1670 1037 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-d7" d="M 966 2573 
+L 653 2259 
+L 1427 1485 
+L 659 717 
+L 973 403 
+L 1741 1171 
+L 2515 403 
+L 2829 717 
+L 2061 1485 
+L 2829 2253 
+L 2515 2573 
+L 1741 1805 
+L 966 2573 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-38"/>
+     <use xlink:href="#LinBiolinumOB-2e" transform="translate(51.399994 0)"/>
+     <use xlink:href="#LinBiolinumOB-34" transform="translate(75.999985 0)"/>
+     <use xlink:href="#LinBiolinumOB-d7" transform="translate(127.399979 0)"/>
+    </g>
+   </g>
+   <g id="text_13">
+    <!-- (a) Block press -->
+    <g transform="translate(29.664928 35.920673) scale(0.075 -0.075)">
+     <defs>
+      <path id="LinBiolinumOB-28" d="M 282 1613 
+C 282 749 653 -256 1760 -1306 
+L 1965 -1133 
+C 1754 -890 1120 -51 1120 1632 
+C 1120 3315 1760 4115 1965 4346 
+L 1760 4525 
+C 998 3872 282 2701 282 1613 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-61" d="M 1990 1421 
+L 1978 826 
+C 1978 742 1926 582 1882 538 
+C 1734 390 1587 320 1408 320 
+C 1216 320 1075 512 1075 685 
+C 1075 915 1152 1197 1478 1286 
+L 1990 1421 
+z
+M 2797 512 
+C 2797 698 2822 1702 2822 1773 
+C 2822 2157 2739 2394 2566 2554 
+C 2362 2733 1978 2810 1670 2810 
+C 1210 2810 595 2605 442 2470 
+L 422 2445 
+L 550 1965 
+L 762 1958 
+C 979 2278 1261 2464 1549 2464 
+C 1830 2464 1990 2304 1990 1811 
+C 1990 1766 1971 1741 1952 1734 
+L 1203 1536 
+C 589 1389 218 1062 218 627 
+C 218 186 646 -64 1094 -64 
+C 1344 -64 1683 19 1971 307 
+L 1984 307 
+C 2074 45 2214 -64 2490 -64 
+C 2739 -64 3059 0 3251 147 
+C 3238 198 3226 250 3187 282 
+C 2931 282 2797 301 2797 512 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-29" d="M 1882 1613 
+C 1882 2470 1510 3482 403 4531 
+L 198 4358 
+C 410 4115 1043 3277 1043 1594 
+C 1043 -90 403 -890 198 -1120 
+L 403 -1299 
+C 1165 -646 1882 525 1882 1613 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-20" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-42" d="M 1568 3520 
+C 1568 3731 1632 3808 2150 3808 
+C 2509 3808 2726 3635 2726 3078 
+C 2726 2611 2598 2400 2067 2400 
+L 1568 2400 
+L 1568 3520 
+z
+M 1568 2061 
+L 2163 2061 
+C 2912 2061 3027 1510 3027 1056 
+C 3027 614 2982 320 2125 320 
+C 1677 320 1568 410 1568 621 
+L 1568 2061 
+z
+M 1133 4128 
+C 915 4128 595 4147 595 4147 
+L 582 4128 
+C 634 3763 659 3328 659 2848 
+L 659 1280 
+C 659 800 634 346 582 0 
+L 589 -19 
+C 589 -19 909 0 1133 0 
+C 1594 0 1741 -19 2310 -19 
+C 3584 -19 4058 627 4058 1178 
+C 4058 1792 3578 2144 3021 2304 
+C 3347 2464 3680 2803 3680 3155 
+C 3680 3584 3360 4147 2170 4147 
+C 1946 4147 1536 4128 1133 4128 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-6c" d="M 550 1280 
+C 550 800 525 339 474 0 
+L 480 -19 
+C 480 -19 749 0 973 0 
+C 1190 0 1459 -19 1459 -19 
+L 1472 0 
+C 1414 365 1395 794 1395 1280 
+L 1395 3200 
+C 1395 3680 1421 4006 1472 4403 
+C 1472 4448 1440 4467 1402 4467 
+C 1235 4403 742 4275 486 4256 
+L 474 4237 
+C 518 3962 550 3520 550 3034 
+L 550 1280 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-6f" d="M 262 1312 
+C 262 461 858 -64 1811 -64 
+C 2790 -64 3360 480 3360 1370 
+C 3360 2176 2906 2810 1824 2810 
+C 909 2810 262 2304 262 1312 
+z
+M 1779 2490 
+C 2323 2490 2451 2086 2451 1197 
+C 2451 461 2189 256 1901 256 
+C 1235 256 1171 966 1171 1459 
+C 1171 2016 1229 2490 1779 2490 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-63" d="M 1901 2490 
+C 2144 2490 2336 2304 2477 1952 
+L 2656 1958 
+L 2810 2579 
+L 2797 2598 
+C 2598 2701 2163 2810 1843 2810 
+C 986 2810 269 2298 269 1293 
+C 269 890 397 576 614 346 
+C 838 96 1267 -64 1754 -64 
+C 2240 -64 2522 38 2810 282 
+C 2790 339 2778 429 2778 531 
+L 2675 563 
+C 2496 346 2182 256 1926 256 
+C 1741 256 1485 416 1370 602 
+C 1254 787 1178 1088 1178 1459 
+C 1178 1760 1222 2003 1331 2182 
+C 1453 2381 1670 2490 1901 2490 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-6b" d="M 550 1280 
+C 550 800 525 339 474 0 
+L 480 -19 
+C 480 -19 749 0 973 0 
+C 1190 0 1459 -19 1459 -19 
+L 1472 0 
+C 1414 365 1395 794 1395 1280 
+L 1395 1370 
+C 1446 1363 1517 1350 1562 1318 
+C 1952 870 2144 589 2490 -19 
+C 2586 -13 2893 0 3002 0 
+C 3104 0 3610 -13 3667 -19 
+L 3680 0 
+C 3200 499 2861 870 2253 1613 
+C 2483 1875 3021 2349 3546 2746 
+L 3533 2765 
+C 3411 2746 2701 2746 2528 2746 
+C 2278 2330 1933 1882 1683 1690 
+C 1613 1638 1478 1606 1395 1594 
+L 1395 3200 
+C 1395 3680 1421 4006 1472 4403 
+C 1472 4448 1440 4467 1402 4467 
+C 1235 4403 742 4275 486 4256 
+L 474 4237 
+C 518 3962 550 3520 550 3034 
+L 550 1280 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-70" d="M 1357 1805 
+C 1498 2144 1856 2362 2074 2362 
+C 2464 2362 2566 1946 2566 1331 
+C 2566 646 2285 256 1926 256 
+C 1766 256 1594 288 1357 486 
+L 1357 1805 
+z
+M 1382 2291 
+L 1350 2310 
+C 1350 2451 1344 2662 1338 2720 
+C 1325 2758 1318 2784 1280 2784 
+C 1094 2752 678 2752 454 2765 
+L 442 2746 
+C 486 2470 512 1978 512 1504 
+L 512 -205 
+C 512 -685 499 -1146 448 -1485 
+L 454 -1504 
+C 454 -1504 704 -1485 928 -1485 
+C 1146 -1485 1408 -1504 1408 -1504 
+L 1421 -1485 
+C 1363 -1120 1357 -685 1357 -205 
+L 1357 115 
+C 1568 -19 1805 -64 2042 -64 
+C 2848 -64 3475 602 3475 1504 
+C 3475 1978 3328 2336 3021 2598 
+C 2874 2726 2650 2810 2374 2810 
+C 2099 2810 1696 2720 1382 2291 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-72" d="M 1440 2234 
+L 1408 2253 
+C 1408 2394 1402 2662 1395 2720 
+C 1382 2758 1376 2784 1338 2784 
+C 1152 2752 736 2752 512 2765 
+L 499 2746 
+C 544 2470 570 1978 570 1504 
+L 570 1152 
+C 570 672 557 346 506 0 
+L 512 -19 
+C 512 -19 717 0 941 0 
+C 1158 0 1466 -19 1466 -19 
+L 1478 0 
+C 1427 365 1414 666 1414 1152 
+L 1414 1619 
+C 1414 2112 1850 2189 1952 2189 
+C 2074 2189 2208 2157 2323 2067 
+L 2438 2080 
+L 2566 2739 
+L 2541 2765 
+C 2432 2797 2330 2810 2214 2810 
+C 1914 2810 1606 2483 1440 2234 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-65" d="M 1107 1632 
+C 1126 1946 1203 2163 1299 2298 
+C 1382 2406 1504 2490 1690 2490 
+C 1946 2490 2106 2189 2106 1632 
+L 1107 1632 
+z
+M 2867 685 
+C 2566 442 2259 422 1990 422 
+C 1677 422 1446 506 1293 672 
+C 1152 826 1082 1050 1082 1344 
+L 1715 1344 
+C 2355 1344 2906 1331 2906 1331 
+L 2944 1370 
+C 2944 2170 2720 2810 1734 2810 
+C 1382 2810 998 2694 742 2490 
+C 435 2234 224 1843 224 1318 
+C 224 941 358 538 627 269 
+C 845 38 1222 -64 1702 -64 
+C 2163 -64 2618 83 2970 486 
+C 2970 570 2931 685 2867 685 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-73" d="M 346 723 
+L 243 109 
+C 589 -19 1011 -64 1242 -64 
+C 2074 -64 2426 339 2426 781 
+C 2426 1357 1971 1536 1517 1779 
+C 1306 1888 1133 2003 1133 2208 
+C 1133 2387 1197 2522 1446 2522 
+C 1760 2522 1946 2221 2029 2042 
+L 2202 2048 
+L 2323 2624 
+L 2310 2643 
+C 2138 2739 1766 2810 1459 2810 
+C 883 2810 378 2528 378 2035 
+C 378 1587 691 1357 1056 1158 
+C 1523 902 1664 787 1664 531 
+C 1664 230 1466 218 1222 218 
+C 992 218 730 358 538 730 
+L 346 723 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-28"/>
+     <use xlink:href="#LinBiolinumOB-61" transform="translate(33.799988 0)"/>
+     <use xlink:href="#LinBiolinumOB-29" transform="translate(85.399979 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(119.199966 0)"/>
+     <use xlink:href="#LinBiolinumOB-42" transform="translate(144.199951 0)"/>
+     <use xlink:href="#LinBiolinumOB-6c" transform="translate(211.699936 0)"/>
+     <use xlink:href="#LinBiolinumOB-6f" transform="translate(242.09993 0)"/>
+     <use xlink:href="#LinBiolinumOB-63" transform="translate(298.699921 0)"/>
+     <use xlink:href="#LinBiolinumOB-6b" transform="translate(345.899918 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(404.099915 0)"/>
+     <use xlink:href="#LinBiolinumOB-70" transform="translate(429.099899 0)"/>
+     <use xlink:href="#LinBiolinumOB-72" transform="translate(487.599884 0)"/>
+     <use xlink:href="#LinBiolinumOB-65" transform="translate(529.699875 0)"/>
+     <use xlink:href="#LinBiolinumOB-73" transform="translate(580.499863 0)"/>
+     <use xlink:href="#LinBiolinumOB-73" transform="translate(622.399857 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 106.353972 68.834597 
+L 106.353972 68.803917 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_6">
+    <path d="M 115.360771 68.548914 
+L 115.360771 68.529865 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_7">
+    <path d="M 120.62941 68.670358 
+L 120.62941 68.664696 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_8">
+    <path d="M 124.367569 68.845511 
+L 124.367569 68.842064 
+" clip-path="url(#p976480a29a)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_22">
+    <defs>
+     <path id="m2e66701cb6" d="M -1.8 1.8 
+L 1.8 1.8 
+L 1.8 -1.8 
+L -1.8 -1.8 
+z
+" style="stroke: #d55e00; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p976480a29a)">
+     <use xlink:href="#m2e66701cb6" x="106.353972" y="68.823119" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p976480a29a)">
+     <use xlink:href="#m2e66701cb6" x="115.360771" y="68.547232" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p976480a29a)">
+     <use xlink:href="#m2e66701cb6" x="120.62941" y="68.664696" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p976480a29a)">
+     <use xlink:href="#m2e66701cb6" x="124.367569" y="68.843213" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 115.360771 67.345671 
+Q 115.360771 67.946452 115.360771 68.547232 
+" style="fill: none; stroke: #d55e00; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <!-- 16×32 -->
+    <g style="fill: #d55e00" transform="translate(107.602919 63.019732) scale(0.065 -0.065)">
+     <defs>
+      <path id="LinBiolinumO-d7" d="M 1907 1472 
+L 2694 2259 
+L 2470 2483 
+L 1690 1696 
+L 909 2483 
+L 678 2259 
+L 1466 1472 
+L 678 691 
+L 909 467 
+L 1690 1248 
+L 2470 467 
+L 2694 691 
+L 1907 1472 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-31"/>
+     <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+     <use xlink:href="#LinBiolinumO-d7" transform="translate(92.999969 0)"/>
+     <use xlink:href="#LinBiolinumO-33" transform="translate(145.699966 0)"/>
+     <use xlink:href="#LinBiolinumO-32" transform="translate(192.199951 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_7">
+    <path d="M 198.020396 107.604682 
+L 333.710697 107.604682 
+L 333.710697 39.920673 
+L 198.020396 39.920673 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_26">
+      <path d="M 202.655053 107.604682 
+L 202.655053 39.920673 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="202.655053" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <!-- 1 -->
+      <g style="fill: #4d4d4d" transform="translate(201.143803 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_28">
+      <path d="M 238.682247 107.604682 
+L 238.682247 39.920673 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="238.682247" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <!-- 16 -->
+      <g style="fill: #4d4d4d" transform="translate(235.659747 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_30">
+      <path d="M 274.709441 107.604682 
+L 274.709441 39.920673 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="274.709441" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <!-- 256 -->
+      <g style="fill: #4d4d4d" transform="translate(270.175691 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-32"/>
+       <use xlink:href="#LinBiolinumO-35" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_32">
+      <path d="M 310.736635 107.604682 
+L 310.736635 39.920673 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="310.736635" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <!-- 4K -->
+      <g style="fill: #4d4d4d" transform="translate(307.180932 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-34"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_19">
+     <!-- Batch size $B$ (total resident environments) -->
+     <g transform="translate(205.420547 128.55476) scale(0.07 -0.07)">
+      <use xlink:href="#LinBiolinumO-42" transform="translate(0 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(61.599991 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(109.699982 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-63" transform="translate(143.699966 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-68" transform="translate(186.59996 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(241.499954 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(266.499939 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(306.09993 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-7a" transform="translate(332.099915 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(373.699905 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(418.999893 0.203125)"/>
+      <use xlink:href="#LinBiolinumOI-42" transform="translate(443.999878 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(503.199875 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-28" transform="translate(528.19986 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(558.199844 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(592.199829 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(642.199814 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(676.199799 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6c" transform="translate(724.299789 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(749.499786 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(774.499771 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(809.999756 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(855.299744 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(894.899734 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-64" transform="translate(920.899719 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(973.899704 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1019.199692 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1073.099686 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(1107.09967 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1132.099655 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1177.399643 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(1231.299637 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(1277.499634 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(1303.499619 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(1338.999603 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1388.999588 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6d" transform="translate(1442.899582 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1523.599564 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1568.899551 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1622.799545 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(1656.79953 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-29" transform="translate(1696.399521 0.203125)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_34">
+      <path d="M 198.020396 100.467566 
+L 333.710697 100.467566 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="198.020396" y="100.467566" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <!-- 300 -->
+      <g style="fill: #4d4d4d" transform="translate(182.952896 102.735965) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_36">
+      <path d="M 198.020396 82.794949 
+L 333.710697 82.794949 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="198.020396" y="82.794949" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <!-- 1K -->
+      <g style="fill: #4d4d4d" transform="translate(184.90899 85.063347) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_38">
+      <path d="M 198.020396 66.668875 
+L 333.710697 66.668875 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="198.020396" y="66.668875" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <!-- 3K -->
+      <g style="fill: #4d4d4d" transform="translate(184.90899 68.937273) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_40">
+      <path d="M 198.020396 48.996257 
+L 333.710697 48.996257 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="198.020396" y="48.996257" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <!-- 10K -->
+      <g style="fill: #4d4d4d" transform="translate(181.88649 51.264656) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_24">
+     <!-- Env-steps / s -->
+     <g transform="translate(176.24149 91.958303) rotate(-90) scale(0.07 -0.07)">
+      <use xlink:href="#LinBiolinumO-45"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(53.799988 0)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(107.699982 0)"/>
+      <use xlink:href="#LinBiolinumO-2d" transform="translate(153.899979 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(187.199966 0)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(226.799957 0)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(260.799942 0)"/>
+      <use xlink:href="#LinBiolinumO-70" transform="translate(306.09993 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(358.399918 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(397.999908 0)"/>
+      <use xlink:href="#LinBiolinumO-2f" transform="translate(422.999893 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(455.299881 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(480.299866 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_42">
+    <path d="M 202.655053 102.905013 
+L 211.661852 97.07129 
+L 220.66865 89.623648 
+L 229.675449 86.116323 
+L 238.682247 81.834776 
+L 247.689046 76.332659 
+L 256.695844 71.246218 
+L 265.702643 67.82647 
+L 274.709441 60.466254 
+L 283.71624 56.097435 
+L 292.723038 52.73942 
+L 301.729837 50.570226 
+L 310.736635 50.343069 
+L 319.743434 50.428266 
+" style="fill: none; stroke-dasharray: 3.3,1.65; stroke-dashoffset: 0; stroke: #7fb2d9; stroke-width: 1.1"/>
+    <g>
+     <use xlink:href="#mcb9746c4eb" x="202.655053" y="102.905013" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="211.661852" y="97.07129" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="220.66865" y="89.623648" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="229.675449" y="86.116323" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="238.682247" y="81.834776" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="247.689046" y="76.332659" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="256.695844" y="71.246218" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="265.702643" y="67.82647" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="274.709441" y="60.466254" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="283.71624" y="56.097435" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="292.723038" y="52.73942" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="301.729837" y="50.570226" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="310.736635" y="50.343069" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="319.743434" y="50.428266" style="fill: #ffffff; stroke: #7fb2d9"/>
+    </g>
+   </g>
+   <g id="LineCollection_9">
+    <path d="M 202.655053 103.675875 
+L 202.655053 102.405268 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 211.661852 97.361421 
+L 211.661852 96.299949 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 220.66865 90.68235 
+L 220.66865 89.454006 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 229.675449 86.415687 
+L 229.675449 85.648974 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 238.682247 81.907828 
+L 238.682247 81.770297 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 247.689046 76.370512 
+L 247.689046 76.021262 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 256.695844 71.524867 
+L 256.695844 70.889031 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 265.702643 68.438921 
+L 265.702643 67.521528 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 274.709441 60.576655 
+L 274.709441 60.443185 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 283.71624 56.197785 
+L 283.71624 56.076733 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 292.723038 53.011088 
+L 292.723038 52.435718 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 301.729837 50.580524 
+L 301.729837 50.523405 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 310.736635 50.388833 
+L 310.736635 50.287185 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 319.743434 50.443486 
+L 319.743434 50.376089 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 202.655053 104.444497 
+L 211.661852 99.077446 
+L 220.66865 93.781114 
+L 229.675449 90.750336 
+L 238.682247 91.591716 
+L 247.689046 91.924198 
+L 256.695844 92.518396 
+L 265.702643 94.775892 
+L 274.709441 97.310035 
+" style="fill: none; stroke: #d55e00; stroke-width: 1.1; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m3518633be5" x="202.655053" y="104.444497" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="211.661852" y="99.077446" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="220.66865" y="93.781114" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="229.675449" y="90.750336" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="238.682247" y="91.591716" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="247.689046" y="91.924198" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="256.695844" y="92.518396" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="265.702643" y="94.775892" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="274.709441" y="97.310035" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="LineCollection_10">
+    <path d="M 202.655053 104.528136 
+L 202.655053 104.425263 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 211.661852 99.2026 
+L 211.661852 99.077446 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 220.66865 93.946482 
+L 220.66865 93.65753 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 229.675449 91.677494 
+L 229.675449 90.715045 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 238.682247 91.677494 
+L 238.682247 90.879619 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 247.689046 92.945902 
+L 247.689046 91.573019 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 256.695844 92.808786 
+L 256.695844 92.385198 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 265.702643 94.892561 
+L 265.702643 94.295762 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 274.709441 97.43287 
+L 274.709441 96.928347 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_11">
+    <path d="M 202.655053 101.277243 
+L 202.655053 100.934855 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 211.661852 96.672995 
+L 211.661852 96.336829 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 220.66865 87.772688 
+L 220.66865 87.430552 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 229.675449 81.562338 
+L 229.675449 81.098716 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 238.682247 76.380939 
+L 238.682247 74.76798 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 247.689046 68.056986 
+L 247.689046 67.736741 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 256.695844 61.439606 
+L 256.695844 61.349766 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 265.702643 56.142269 
+L 265.702643 55.904878 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 274.709441 50.719844 
+L 274.709441 50.385445 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 283.71624 46.566366 
+L 283.71624 46.472626 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 292.723038 44.579408 
+L 292.723038 44.502474 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 301.729837 43.094301 
+L 301.729837 42.997219 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 310.736635 43.753803 
+L 310.736635 43.731431 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 319.743434 44.780576 
+L 319.743434 44.763954 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_12">
+    <path d="M 297.09518 76.892305 
+L 305.139015 76.892305 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke-dasharray: 0.6,0.6; stroke-dashoffset: 0; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 198.020396 107.604682 
+L 198.020396 39.920673 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 198.020396 107.604682 
+L 333.710698 107.604682 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 202.655053 101.210182 
+L 211.661852 96.481557 
+L 220.66865 87.55183 
+L 229.675449 81.111798 
+L 238.682247 75.131813 
+L 247.689046 67.940208 
+L 256.695844 61.411878 
+L 265.702643 56.011016 
+L 274.709441 50.441704 
+L 283.71624 46.547223 
+L 292.723038 44.526702 
+L 301.729837 43.084093 
+L 310.736635 43.741074 
+L 319.743434 44.766154 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m3242ed37f8" x="202.655053" y="101.210182" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="211.661852" y="96.481557" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="220.66865" y="87.55183" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="229.675449" y="81.111798" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="238.682247" y="75.131813" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="247.689046" y="67.940208" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="256.695844" y="61.411878" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="265.702643" y="56.011016" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="274.709441" y="50.441704" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="283.71624" y="46.547223" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="292.723038" y="44.526702" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="301.729837" y="43.084093" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="310.736635" y="43.741074" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="319.743434" y="44.766154" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 301.729837 74.723391 
+Q 301.729837 59.239152 301.729837 43.754913 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 303.129837 71.923391 
+L 301.729837 74.723391 
+L 300.329837 71.923391 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 300.329837 46.554913 
+L 301.729837 43.754913 
+L 303.129837 46.554913 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <!-- 10.0× -->
+    <g style="fill: #262626" transform="translate(304.629378 61.608589) scale(0.07 -0.07)">
+     <defs>
+      <path id="LinBiolinumOB-31" d="M 2349 1210 
+L 2349 2829 
+C 2349 3520 2406 3782 2419 3872 
+C 2419 3904 2400 3904 2374 3904 
+C 1958 3770 1248 3558 653 3424 
+L 666 3149 
+C 947 3187 1235 3187 1363 3187 
+C 1472 3187 1478 3002 1478 2771 
+L 1478 1210 
+C 1478 710 1466 358 1408 0 
+L 1414 -19 
+C 1414 -19 1670 0 1907 0 
+C 2138 0 2413 -19 2413 -19 
+L 2426 0 
+C 2368 384 2349 704 2349 1210 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-30" d="M 1664 3616 
+C 1907 3616 2189 3219 2189 2093 
+C 2189 550 1894 211 1638 211 
+C 1101 211 1107 1293 1107 1837 
+C 1107 3392 1408 3616 1664 3616 
+z
+M 1632 -64 
+C 2266 -64 3098 442 3098 1965 
+C 3098 3469 2304 3904 1664 3904 
+C 838 3904 192 3187 192 1907 
+C 192 858 698 -64 1632 -64 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-31"/>
+     <use xlink:href="#LinBiolinumOB-30" transform="translate(51.399994 0)"/>
+     <use xlink:href="#LinBiolinumOB-2e" transform="translate(102.799988 0)"/>
+     <use xlink:href="#LinBiolinumOB-30" transform="translate(127.399979 0)"/>
+     <use xlink:href="#LinBiolinumOB-d7" transform="translate(178.799973 0)"/>
+    </g>
+   </g>
+   <g id="text_26">
+    <!-- (b) Cloth press -->
+    <g transform="translate(198.020396 35.920673) scale(0.075 -0.075)">
+     <defs>
+      <path id="LinBiolinumOB-62" d="M 1504 339 
+C 1408 403 1389 512 1389 691 
+L 1389 2099 
+C 1702 2323 1837 2374 1990 2374 
+C 2381 2374 2592 2042 2592 1421 
+C 2592 1056 2554 762 2451 557 
+C 2342 326 2150 256 1965 256 
+C 1747 256 1600 282 1504 339 
+z
+M 1389 3200 
+C 1389 3674 1421 4006 1466 4403 
+C 1466 4448 1453 4467 1408 4467 
+C 1248 4403 742 4275 480 4256 
+L 467 4237 
+C 518 3962 544 3520 544 3034 
+L 544 858 
+C 544 608 525 96 493 -38 
+C 512 -51 525 -64 563 -70 
+C 646 -58 934 70 1024 70 
+C 1094 70 1286 26 1389 -13 
+C 1491 -58 1779 -64 2003 -64 
+C 2342 -64 2688 32 2963 275 
+C 3277 538 3501 973 3501 1549 
+C 3501 1926 3386 2272 3149 2490 
+C 2899 2720 2618 2810 2272 2810 
+C 1997 2810 1773 2746 1389 2458 
+L 1389 3200 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-43" d="M 2650 4211 
+C 2067 4211 1523 4045 1126 3738 
+C 621 3341 333 2682 333 1978 
+C 333 1306 614 640 1120 301 
+C 1504 45 1888 -70 2426 -70 
+C 3002 -70 3635 109 4173 666 
+L 4019 883 
+C 3539 422 3187 314 2592 314 
+C 1894 314 1370 1011 1370 2099 
+C 1370 3398 2074 3853 2598 3853 
+C 3174 3853 3514 3584 3776 3059 
+L 3968 3066 
+C 3994 3392 4026 3584 4096 3898 
+L 4083 3917 
+C 4083 3917 3430 4211 2650 4211 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-74" d="M 576 2746 
+C 442 2746 307 2752 230 2758 
+C 192 2650 147 2547 90 2451 
+L 122 2406 
+C 230 2419 429 2419 576 2419 
+L 557 1670 
+C 544 1286 538 755 538 563 
+C 538 262 749 -64 1158 -64 
+C 1491 -64 1824 -6 2099 160 
+C 2099 262 2061 358 1990 403 
+C 1850 333 1786 326 1619 326 
+C 1446 326 1382 576 1382 838 
+C 1382 1030 1376 1357 1389 1741 
+L 1402 2419 
+L 1645 2419 
+C 1798 2419 2016 2419 2106 2406 
+C 2112 2502 2144 2618 2182 2707 
+L 2150 2758 
+C 2029 2752 1850 2739 1702 2739 
+L 1402 2739 
+C 1402 3098 1402 3290 1434 3629 
+C 1434 3674 1414 3693 1376 3693 
+C 1216 3629 870 3462 614 3405 
+L 602 3386 
+C 576 3219 576 2995 576 2746 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-68" d="M 550 3034 
+L 550 1152 
+C 550 672 525 339 474 0 
+L 480 -19 
+C 480 -19 768 0 992 0 
+C 1210 0 1421 -19 1421 -19 
+L 1434 0 
+C 1402 365 1395 666 1395 1152 
+L 1395 1805 
+C 1638 2125 1907 2317 2138 2317 
+C 2310 2317 2470 2189 2470 1722 
+L 2470 1152 
+C 2470 672 2470 339 2432 0 
+L 2438 -19 
+C 2438 -19 2752 0 2976 0 
+C 3194 0 3366 -19 3366 -19 
+L 3379 0 
+C 3322 365 3315 666 3315 1152 
+L 3315 1862 
+C 3315 2438 3066 2810 2490 2810 
+C 2163 2810 1690 2611 1395 2234 
+L 1370 2246 
+L 1395 2803 
+L 1395 3200 
+C 1395 3680 1408 4006 1459 4403 
+C 1459 4448 1440 4467 1402 4467 
+C 1235 4403 742 4275 486 4256 
+L 474 4237 
+C 518 3962 550 3520 550 3034 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-28"/>
+     <use xlink:href="#LinBiolinumOB-62" transform="translate(33.799988 0)"/>
+     <use xlink:href="#LinBiolinumOB-29" transform="translate(92.399979 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(126.199966 0)"/>
+     <use xlink:href="#LinBiolinumOB-43" transform="translate(151.199951 0)"/>
+     <use xlink:href="#LinBiolinumOB-6c" transform="translate(221.799942 0)"/>
+     <use xlink:href="#LinBiolinumOB-6f" transform="translate(252.199936 0)"/>
+     <use xlink:href="#LinBiolinumOB-74" transform="translate(308.799927 0)"/>
+     <use xlink:href="#LinBiolinumOB-68" transform="translate(344.199921 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(404.799911 0)"/>
+     <use xlink:href="#LinBiolinumOB-70" transform="translate(429.799896 0)"/>
+     <use xlink:href="#LinBiolinumOB-72" transform="translate(488.299881 0)"/>
+     <use xlink:href="#LinBiolinumOB-65" transform="translate(530.399872 0)"/>
+     <use xlink:href="#LinBiolinumOB-73" transform="translate(581.19986 0)"/>
+     <use xlink:href="#LinBiolinumOB-73" transform="translate(623.099854 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_13">
+    <path d="M 261.964484 77.016542 
+L 261.964484 76.804204 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_14">
+    <path d="M 265.702643 77.04727 
+L 265.702643 76.819828 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_15">
+    <path d="M 265.702643 77.364223 
+L 265.702643 77.153828 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_16">
+    <path d="M 270.971282 77.19286 
+L 270.971282 77.024465 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_17">
+    <path d="M 274.709441 77.540689 
+L 274.709441 77.154828 
+" clip-path="url(#pda8cb0e4d7)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_45">
+    <g clip-path="url(#pda8cb0e4d7)">
+     <use xlink:href="#m2e66701cb6" x="261.964484" y="76.944435" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_46">
+    <g clip-path="url(#pda8cb0e4d7)">
+     <use xlink:href="#m2e66701cb6" x="265.702643" y="76.892305" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_47">
+    <g clip-path="url(#pda8cb0e4d7)">
+     <use xlink:href="#m2e66701cb6" x="265.702643" y="77.311594" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_48">
+    <g clip-path="url(#pda8cb0e4d7)">
+     <use xlink:href="#m2e66701cb6" x="270.971282" y="77.167828" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_49">
+    <g clip-path="url(#pda8cb0e4d7)">
+     <use xlink:href="#m2e66701cb6" x="274.709441" y="77.402803" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_11">
+    <path d="M 265.702643 81.096817 
+Q 265.702643 80.146285 265.702643 79.195754 
+" style="fill: none; stroke: #d55e00; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_27">
+    <!-- 16×8 -->
+    <g style="fill: #d55e00" transform="translate(259.456041 88.429102) scale(0.065 -0.065)">
+     <defs>
+      <path id="LinBiolinumO-38" d="M 1504 3693 
+C 1920 3693 2074 3411 2074 3110 
+C 2074 2765 1734 2458 1555 2330 
+L 1357 2445 
+C 954 2707 909 2944 909 3142 
+C 909 3443 1120 3693 1504 3693 
+z
+M 2547 3104 
+C 2547 3565 2176 3904 1542 3904 
+C 890 3904 429 3520 429 3027 
+C 429 2669 627 2349 992 2138 
+L 1120 2067 
+C 960 1946 832 1843 672 1702 
+C 410 1472 250 1184 250 934 
+C 250 282 768 -58 1446 -58 
+C 2285 -58 2739 550 2739 1037 
+C 2739 1408 2534 1690 2182 1920 
+L 1792 2176 
+C 2080 2368 2547 2694 2547 3104 
+z
+M 1459 154 
+C 1165 154 749 358 749 934 
+C 749 1126 800 1555 1350 1920 
+L 1645 1734 
+C 2042 1485 2208 1203 2208 902 
+C 2208 282 1754 154 1459 154 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-31"/>
+     <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+     <use xlink:href="#LinBiolinumO-d7" transform="translate(92.999969 0)"/>
+     <use xlink:href="#LinBiolinumO-38" transform="translate(145.699966 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_12">
+    <path d="M 365.309459 107.604682 
+L 500.99976 107.604682 
+L 500.99976 39.920673 
+L 365.309459 39.920673 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_9">
+     <g id="line2d_50">
+      <path d="M 369.944116 107.604682 
+L 369.944116 39.920673 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="369.944116" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <!-- 1 -->
+      <g style="fill: #4d4d4d" transform="translate(368.432866 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_52">
+      <path d="M 405.97131 107.604682 
+L 405.97131 39.920673 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="405.97131" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <!-- 16 -->
+      <g style="fill: #4d4d4d" transform="translate(402.94881 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_54">
+      <path d="M 441.998504 107.604682 
+L 441.998504 39.920673 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="441.998504" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <!-- 256 -->
+      <g style="fill: #4d4d4d" transform="translate(437.464754 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-32"/>
+       <use xlink:href="#LinBiolinumO-35" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-36" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_56">
+      <path d="M 478.025698 107.604682 
+L 478.025698 39.920673 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#ma7c07ad9a3" x="478.025698" y="107.604682" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <!-- 4K -->
+      <g style="fill: #4d4d4d" transform="translate(474.469995 118.141479) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-34"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_32">
+     <!-- Batch size $B$ (total resident environments) -->
+     <g transform="translate(372.709609 128.55476) scale(0.07 -0.07)">
+      <use xlink:href="#LinBiolinumO-42" transform="translate(0 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(61.599991 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(109.699982 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-63" transform="translate(143.699966 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-68" transform="translate(186.59996 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(241.499954 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(266.499939 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(306.09993 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-7a" transform="translate(332.099915 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(373.699905 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(418.999893 0.203125)"/>
+      <use xlink:href="#LinBiolinumOI-42" transform="translate(443.999878 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(503.199875 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-28" transform="translate(528.19986 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(558.199844 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(592.199829 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(642.199814 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-61" transform="translate(676.199799 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6c" transform="translate(724.299789 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(749.499786 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(774.499771 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(809.999756 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(855.299744 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(894.899734 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-64" transform="translate(920.899719 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(973.899704 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1019.199692 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1073.099686 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(1107.09967 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1132.099655 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1177.399643 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(1231.299637 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-69" transform="translate(1277.499634 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-72" transform="translate(1303.499619 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6f" transform="translate(1338.999603 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1388.999588 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6d" transform="translate(1442.899582 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(1523.599564 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(1568.899551 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(1622.799545 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(1656.79953 0.203125)"/>
+      <use xlink:href="#LinBiolinumO-29" transform="translate(1696.399521 0.203125)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_10">
+     <g id="line2d_58">
+      <path d="M 365.309459 104.2771 
+L 500.99976 104.2771 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="365.309459" y="104.2771" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <!-- 100 -->
+      <g style="fill: #4d4d4d" transform="translate(350.241959 106.545498) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_60">
+      <path d="M 365.309459 88.192361 
+L 500.99976 88.192361 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="365.309459" y="88.192361" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <!-- 300 -->
+      <g style="fill: #4d4d4d" transform="translate(350.241959 90.46076) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(46.499985 0)"/>
+       <use xlink:href="#LinBiolinumO-30" transform="translate(92.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_62">
+      <path d="M 365.309459 70.565044 
+L 500.99976 70.565044 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="365.309459" y="70.565044" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <!-- 1K -->
+      <g style="fill: #4d4d4d" transform="translate(352.198052 72.833442) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-31"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_64">
+      <path d="M 365.309459 54.480306 
+L 500.99976 54.480306 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #e3e3e3; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#ma658aebd3d" x="365.309459" y="54.480306" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <!-- 3K -->
+      <g style="fill: #4d4d4d" transform="translate(352.198052 56.748704) scale(0.065 -0.065)">
+       <use xlink:href="#LinBiolinumO-33"/>
+       <use xlink:href="#LinBiolinumO-4b" transform="translate(46.499985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_37">
+     <!-- Env-steps / s -->
+     <g transform="translate(344.596959 91.958303) rotate(-90) scale(0.07 -0.07)">
+      <use xlink:href="#LinBiolinumO-45"/>
+      <use xlink:href="#LinBiolinumO-6e" transform="translate(53.799988 0)"/>
+      <use xlink:href="#LinBiolinumO-76" transform="translate(107.699982 0)"/>
+      <use xlink:href="#LinBiolinumO-2d" transform="translate(153.899979 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(187.199966 0)"/>
+      <use xlink:href="#LinBiolinumO-74" transform="translate(226.799957 0)"/>
+      <use xlink:href="#LinBiolinumO-65" transform="translate(260.799942 0)"/>
+      <use xlink:href="#LinBiolinumO-70" transform="translate(306.09993 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(358.399918 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(397.999908 0)"/>
+      <use xlink:href="#LinBiolinumO-2f" transform="translate(422.999893 0)"/>
+      <use xlink:href="#LinBiolinumO-20" transform="translate(455.299881 0)"/>
+      <use xlink:href="#LinBiolinumO-73" transform="translate(480.299866 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_66">
+    <path d="M 369.944116 104.528136 
+L 378.950914 96.142469 
+L 387.957713 88.790035 
+L 396.964511 82.187798 
+L 405.97131 76.347789 
+L 414.978108 69.533464 
+L 423.984907 64.9095 
+L 432.991705 61.870083 
+L 441.998504 55.491996 
+L 451.005302 51.192592 
+L 460.012101 47.609376 
+L 469.018899 46.372859 
+" style="fill: none; stroke-dasharray: 3.3,1.65; stroke-dashoffset: 0; stroke: #7fb2d9; stroke-width: 1.1"/>
+    <g>
+     <use xlink:href="#mcb9746c4eb" x="369.944116" y="104.528136" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="378.950914" y="96.142469" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="387.957713" y="88.790035" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="396.964511" y="82.187798" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="405.97131" y="76.347789" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="414.978108" y="69.533464" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="423.984907" y="64.9095" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="432.991705" y="61.870083" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="441.998504" y="55.491996" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="451.005302" y="51.192592" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="460.012101" y="47.609376" style="fill: #ffffff; stroke: #7fb2d9"/>
+     <use xlink:href="#mcb9746c4eb" x="469.018899" y="46.372859" style="fill: #ffffff; stroke: #7fb2d9"/>
+    </g>
+   </g>
+   <g id="LineCollection_18">
+    <path d="M 369.944116 104.528136 
+L 369.944116 104.233243 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 378.950914 96.269012 
+L 378.950914 95.793858 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 387.957713 89.562438 
+L 387.957713 88.628254 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 396.964511 82.197516 
+L 396.964511 81.857982 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 405.97131 76.367361 
+L 405.97131 76.332585 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 414.978108 70.034522 
+L 414.978108 69.435549 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 423.984907 65.104816 
+L 423.984907 64.878689 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 432.991705 62.084263 
+L 432.991705 61.779012 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 441.998504 55.633877 
+L 441.998504 55.453871 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 451.005302 51.436332 
+L 451.005302 51.109396 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 460.012101 47.679749 
+L 460.012101 47.574925 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+    <path d="M 469.018899 46.510678 
+L 469.018899 46.314349 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #7fb2d9; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_67">
+    <path d="M 369.944116 98.686373 
+L 378.950914 91.949439 
+L 387.957713 83.737215 
+L 396.964511 79.766648 
+L 405.97131 75.3889 
+L 414.978108 73.075973 
+L 423.984907 72.708686 
+L 432.991705 75.482831 
+L 441.998504 78.272733 
+" style="fill: none; stroke: #d55e00; stroke-width: 1.1; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m3518633be5" x="369.944116" y="98.686373" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="378.950914" y="91.949439" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="387.957713" y="83.737215" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="396.964511" y="79.766648" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="405.97131" y="75.3889" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="414.978108" y="73.075973" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="423.984907" y="72.708686" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="432.991705" y="75.482831" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+     <use xlink:href="#m3518633be5" x="441.998504" y="78.272733" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="LineCollection_19">
+    <path d="M 369.944116 99.350823 
+L 369.944116 98.576851 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 378.950914 92.031674 
+L 378.950914 91.748961 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 387.957713 84.739111 
+L 387.957713 83.103156 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 396.964511 79.979541 
+L 396.964511 78.792436 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 405.97131 76.371714 
+L 405.97131 75.255173 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 414.978108 73.13344 
+L 414.978108 72.277793 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 423.984907 72.862031 
+L 423.984907 72.536814 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 432.991705 75.97445 
+L 432.991705 74.706877 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+    <path d="M 441.998504 78.344789 
+L 441.998504 77.418265 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_20">
+    <path d="M 369.944116 104.131417 
+L 369.944116 103.98717 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 378.950914 95.373437 
+L 378.950914 95.167669 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 387.957713 87.740652 
+L 387.957713 87.169881 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 396.964511 79.43555 
+L 396.964511 79.283386 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 405.97131 73.370909 
+L 405.97131 73.13344 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 414.978108 66.17014 
+L 414.978108 66.14089 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 423.984907 61.400705 
+L 423.984907 61.242624 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 432.991705 56.529337 
+L 432.991705 56.331404 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 441.998504 50.622907 
+L 441.998504 50.548846 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 451.005302 47.587415 
+L 451.005302 46.694184 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 460.012101 43.57331 
+L 460.012101 43.415683 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+    <path d="M 469.018899 43.374712 
+L 469.018899 42.997219 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_21">
+    <path d="M 464.384242 66.106298 
+L 472.428077 66.106298 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke-dasharray: 0.6,0.6; stroke-dashoffset: 0; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 365.309459 107.604682 
+L 365.309459 39.920673 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 365.309459 107.604682 
+L 500.99976 107.604682 
+" style="fill: none; stroke: #4d4d4d; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_68">
+    <path d="M 369.944116 104.030295 
+L 378.950914 95.349547 
+L 387.957713 87.646315 
+L 396.964511 79.288699 
+L 405.97131 73.254332 
+L 414.978108 66.167971 
+L 423.984907 61.30783 
+L 432.991705 56.502977 
+L 441.998504 50.571623 
+L 451.005302 46.821764 
+L 460.012101 43.57192 
+L 469.018899 43.020404 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: square"/>
+    <g>
+     <use xlink:href="#m3242ed37f8" x="369.944116" y="104.030295" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="378.950914" y="95.349547" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="387.957713" y="87.646315" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="396.964511" y="79.288699" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="405.97131" y="73.254332" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="414.978108" y="66.167971" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="423.984907" y="61.30783" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="432.991705" y="56.502977" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="441.998504" y="50.571623" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="451.005302" y="46.821764" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="460.012101" y="43.57192" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#m3242ed37f8" x="469.018899" y="43.020404" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="text_38">
+    <!-- grown -->
+    <g style="fill: #0072b2" transform="translate(483.025698 47.566638) scale(0.065 -0.065)">
+     <defs>
+      <path id="LinBiolinumO-67" d="M 646 -666 
+C 646 -454 838 -218 1062 -96 
+C 1248 -96 1542 -77 1632 -77 
+C 1939 -77 2131 -83 2310 -186 
+C 2496 -294 2560 -480 2560 -646 
+C 2560 -1037 2035 -1242 1485 -1242 
+C 1069 -1242 646 -1101 646 -666 
+z
+M 2496 1824 
+C 2496 2266 2323 2470 2170 2566 
+C 2362 2554 2573 2528 2842 2502 
+L 2861 2522 
+C 2848 2579 2842 2630 2842 2688 
+C 2842 2746 2848 2797 2861 2854 
+L 2842 2874 
+C 2534 2842 2304 2778 1830 2752 
+C 1715 2790 1574 2810 1440 2810 
+C 934 2810 352 2470 352 1837 
+C 352 1357 627 1139 806 1037 
+C 621 909 397 723 397 506 
+C 397 243 550 13 890 -51 
+C 717 -122 512 -243 352 -371 
+C 269 -493 205 -678 205 -794 
+C 205 -1299 755 -1517 1434 -1517 
+C 2432 -1517 3027 -1101 3027 -499 
+C 3027 -218 2938 -19 2758 134 
+C 2515 339 2080 346 1856 346 
+C 1747 346 1491 333 1344 314 
+C 1254 307 1190 301 1158 301 
+C 979 301 787 326 787 602 
+C 787 730 819 838 960 960 
+C 1043 915 1235 870 1434 870 
+C 2099 870 2496 1318 2496 1824 
+z
+M 1997 1818 
+C 1997 1427 1837 1126 1453 1126 
+C 992 1126 851 1427 851 1869 
+C 851 2291 1043 2566 1414 2566 
+C 1830 2566 1997 2272 1997 1818 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-77" d="M 1312 -26 
+C 1376 -6 1459 -6 1523 -6 
+C 1587 -6 1696 -6 1754 -26 
+C 1926 461 2112 992 2317 1491 
+C 2509 992 2714 474 2899 -19 
+C 2963 0 3002 0 3066 0 
+C 3130 0 3245 0 3302 -19 
+C 3616 736 4128 1965 4493 2765 
+C 4435 2746 4282 2746 4218 2746 
+C 4154 2746 4058 2746 4000 2765 
+C 3763 2010 3475 1190 3206 576 
+L 3155 576 
+C 2893 1280 2694 2086 2547 2765 
+C 2464 2746 2317 2746 2227 2746 
+C 2125 2746 1958 2746 1856 2765 
+C 1939 2502 2042 2221 2150 1926 
+C 1984 1446 1805 966 1619 570 
+L 1581 570 
+C 1261 1299 1050 2022 819 2758 
+C 736 2739 589 2739 499 2739 
+C 397 2739 230 2739 128 2758 
+C 557 1818 954 909 1312 -26 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-67"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(49.899994 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(85.399979 0)"/>
+     <use xlink:href="#LinBiolinumO-77" transform="translate(135.399963 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(207.599945 0)"/>
+    </g>
+   </g>
+   <g id="patch_15">
+    <path d="M 469.018899 63.933429 
+Q 469.018899 53.812327 469.018899 43.691224 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 470.418899 61.133429 
+L 469.018899 63.933429 
+L 467.618899 61.133429 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+    <path d="M 467.618899 46.491224 
+L 469.018899 43.691224 
+L 470.418899 46.491224 
+" style="fill: none; stroke: #262626; stroke-width: 0.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_39">
+    <!-- 4.9× -->
+    <g style="fill: #262626" transform="translate(471.918441 60.339202) scale(0.07 -0.07)">
+     <defs>
+      <path id="LinBiolinumOB-39" d="M 2246 1990 
+C 1997 1837 1888 1824 1773 1824 
+C 1402 1824 1146 2266 1146 2650 
+C 1146 3341 1350 3654 1581 3654 
+C 1901 3654 2253 3405 2253 2291 
+C 2253 2221 2253 2061 2246 1990 
+z
+M 461 198 
+C 435 115 448 -6 499 -64 
+C 1402 -38 1882 134 2368 557 
+C 2854 973 3059 1651 3059 2266 
+C 3059 3635 2304 3904 1658 3904 
+C 659 3904 288 3098 288 2534 
+C 288 2221 506 1523 1555 1504 
+C 1709 1523 1978 1600 2208 1722 
+C 2163 1261 1946 826 1645 582 
+C 1267 275 826 218 461 198 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-34"/>
+     <use xlink:href="#LinBiolinumOB-2e" transform="translate(51.399994 0)"/>
+     <use xlink:href="#LinBiolinumOB-39" transform="translate(75.999985 0)"/>
+     <use xlink:href="#LinBiolinumOB-d7" transform="translate(127.399979 0)"/>
+    </g>
+   </g>
+   <g id="text_40">
+    <!-- (c) Franka cloth fold -->
+    <g transform="translate(365.309459 35.920673) scale(0.075 -0.075)">
+     <defs>
+      <path id="LinBiolinumOB-46" d="M 2995 4128 
+L 1101 4128 
+C 883 4128 563 4147 563 4147 
+L 550 4128 
+C 602 3763 627 3328 627 2848 
+L 627 1280 
+C 627 800 602 346 550 0 
+L 557 -19 
+C 557 -19 877 0 1101 0 
+C 1318 0 1600 -19 1600 -19 
+L 1613 0 
+C 1562 365 1549 800 1549 1280 
+L 1549 1926 
+C 1856 1926 2624 1907 3066 1862 
+L 3085 1882 
+C 3072 1939 3066 2067 3066 2125 
+C 3066 2182 3072 2304 3085 2362 
+L 3066 2381 
+C 2688 2349 2304 2317 1549 2317 
+L 1549 2848 
+C 1549 2957 1555 3539 1600 3693 
+C 2458 3693 3398 3552 3398 3552 
+L 3411 3578 
+C 3405 3629 3398 3846 3398 3904 
+C 3398 3955 3405 4038 3411 4128 
+L 3398 4147 
+C 3296 4134 3149 4128 2995 4128 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-6e" d="M 3277 1152 
+L 3277 1862 
+C 3277 2534 2963 2810 2387 2810 
+C 2061 2810 1677 2611 1382 2234 
+L 1350 2253 
+C 1350 2394 1344 2662 1338 2720 
+C 1325 2758 1318 2784 1280 2784 
+C 1094 2752 678 2752 454 2765 
+L 442 2746 
+C 486 2470 512 1978 512 1504 
+L 512 1152 
+C 512 672 493 339 442 0 
+L 454 -19 
+C 454 -19 755 0 979 0 
+C 1197 0 1376 -19 1376 -19 
+L 1395 0 
+C 1363 365 1357 666 1357 1152 
+L 1357 1805 
+C 1600 2125 1869 2317 2099 2317 
+C 2272 2317 2432 2189 2432 1722 
+L 2432 1152 
+C 2432 672 2432 339 2394 0 
+L 2406 -19 
+C 2406 -19 2611 0 2835 0 
+C 3053 0 3334 -19 3334 -19 
+L 3347 0 
+C 3290 365 3277 666 3277 1152 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-66" d="M 1421 2426 
+L 1664 2426 
+C 1818 2426 2035 2419 2125 2413 
+C 2131 2509 2163 2618 2202 2714 
+L 2170 2765 
+C 2048 2752 1869 2746 1722 2746 
+L 1421 2746 
+L 1421 2810 
+C 1421 2970 1376 3283 1376 3424 
+C 1376 3776 1568 4026 1914 4026 
+C 2099 4026 2272 3885 2323 3706 
+L 2515 3712 
+C 2534 3891 2605 4224 2662 4358 
+L 2656 4378 
+C 2605 4410 2374 4467 2176 4467 
+C 1690 4467 1306 4301 1037 4026 
+C 755 3731 595 3328 595 2938 
+L 595 2746 
+C 461 2746 326 2752 250 2758 
+C 211 2650 166 2547 109 2451 
+L 141 2406 
+C 250 2419 448 2419 595 2419 
+L 595 1274 
+C 595 794 595 320 550 -6 
+L 557 -26 
+C 557 -26 813 -6 1037 -6 
+C 1254 -6 1478 -26 1478 -26 
+L 1491 -6 
+C 1446 365 1446 794 1440 1274 
+L 1421 2426 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumOB-64" d="M 2387 851 
+C 2227 442 2022 307 1766 307 
+C 1421 307 1190 614 1190 1414 
+C 1190 2278 1466 2490 1779 2490 
+C 2080 2490 2317 2266 2387 1939 
+L 2387 851 
+z
+M 2387 346 
+L 2400 346 
+L 2432 0 
+C 2432 -13 2451 -19 2490 -19 
+C 2573 -13 2803 0 2893 0 
+C 2976 0 3258 -6 3341 -19 
+L 3354 0 
+C 3302 275 3232 749 3232 1229 
+L 3232 3200 
+C 3232 3674 3258 4006 3309 4403 
+C 3309 4448 3277 4467 3238 4467 
+C 3072 4403 2579 4275 2323 4256 
+L 2310 4237 
+C 2355 3962 2387 3520 2387 3034 
+L 2387 2522 
+C 2266 2694 1965 2810 1786 2810 
+C 1357 2810 1120 2720 832 2509 
+C 435 2221 282 1754 282 1299 
+C 282 512 762 -64 1472 -64 
+C 1875 -64 2214 45 2387 346 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumOB-28"/>
+     <use xlink:href="#LinBiolinumOB-63" transform="translate(33.799988 0)"/>
+     <use xlink:href="#LinBiolinumOB-29" transform="translate(80.999985 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(114.799973 0)"/>
+     <use xlink:href="#LinBiolinumOB-46" transform="translate(139.799957 0)"/>
+     <use xlink:href="#LinBiolinumOB-72" transform="translate(195.199951 0)"/>
+     <use xlink:href="#LinBiolinumOB-61" transform="translate(237.299942 0)"/>
+     <use xlink:href="#LinBiolinumOB-6e" transform="translate(288.899933 0)"/>
+     <use xlink:href="#LinBiolinumOB-6b" transform="translate(348.899918 0)"/>
+     <use xlink:href="#LinBiolinumOB-61" transform="translate(407.099915 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(458.699905 0)"/>
+     <use xlink:href="#LinBiolinumOB-63" transform="translate(483.69989 0)"/>
+     <use xlink:href="#LinBiolinumOB-6c" transform="translate(530.899887 0)"/>
+     <use xlink:href="#LinBiolinumOB-6f" transform="translate(561.299881 0)"/>
+     <use xlink:href="#LinBiolinumOB-74" transform="translate(617.899872 0)"/>
+     <use xlink:href="#LinBiolinumOB-68" transform="translate(653.299866 0)"/>
+     <use xlink:href="#LinBiolinumOB-20" transform="translate(713.899857 0)"/>
+     <use xlink:href="#LinBiolinumOB-66" transform="translate(738.899841 0)"/>
+     <use xlink:href="#LinBiolinumOB-6f" transform="translate(775.499832 0)"/>
+     <use xlink:href="#LinBiolinumOB-6c" transform="translate(832.099823 0)"/>
+     <use xlink:href="#LinBiolinumOB-64" transform="translate(862.499817 0)"/>
+    </g>
+   </g>
+   <g id="LineCollection_22">
+    <path d="M 432.991705 66.722653 
+L 432.991705 66.043808 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_23">
+    <path d="M 441.998504 66.27571 
+L 441.998504 66.013735 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="LineCollection_24">
+    <path d="M 441.998504 66.805093 
+L 441.998504 66.618295 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #d55e00; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_69">
+    <g clip-path="url(#peab7c1b5ab)">
+     <use xlink:href="#m2e66701cb6" x="432.991705" y="66.629481" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_70">
+    <g clip-path="url(#peab7c1b5ab)">
+     <use xlink:href="#m2e66701cb6" x="441.998504" y="66.106298" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_71">
+    <g clip-path="url(#peab7c1b5ab)">
+     <use xlink:href="#m2e66701cb6" x="441.998504" y="66.762121" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="LineCollection_25">
+    <path d="M 478.025698 46.248003 
+L 478.025698 45.904399 
+" clip-path="url(#peab7c1b5ab)" style="fill: none; stroke: #0072b2; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_72">
+    <defs>
+     <path id="m7518b53d89" d="M -0 2.404163 
+L 2.404163 0 
+L 0 -2.404163 
+L -2.404163 -0 
+z
+" style="stroke: #0072b2; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#peab7c1b5ab)">
+     <use xlink:href="#m7518b53d89" x="478.025698" y="46.075193" style="fill: #ffffff; stroke: #0072b2; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 446.63308 73.430964 
+Q 444.93019 70.73965 443.2273 68.048336 
+" style="fill: none; stroke: #d55e00; stroke-width: 0.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_41">
+    <!-- 16×16 -->
+    <g style="fill: #d55e00" transform="translate(445.998504 80.643095) scale(0.065 -0.065)">
+     <use xlink:href="#LinBiolinumO-31"/>
+     <use xlink:href="#LinBiolinumO-36" transform="translate(46.499985 0)"/>
+     <use xlink:href="#LinBiolinumO-d7" transform="translate(92.999969 0)"/>
+     <use xlink:href="#LinBiolinumO-31" transform="translate(145.699966 0)"/>
+     <use xlink:href="#LinBiolinumO-36" transform="translate(192.199951 0)"/>
+    </g>
+   </g>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_73">
+    <path d="M 6.12 8.5 
+L 12.24 8.5 
+L 18.36 8.5 
+" style="fill: none; stroke: #0072b2; stroke-width: 1.4; stroke-linecap: square"/>
+    <defs>
+     <path id="m9e70c2edea" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #0072b2"/>
+    </defs>
+    <g>
+     <use xlink:href="#m9e70c2edea" x="12.24" y="8.5" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <!-- B-IPC, refill -->
+    <g transform="translate(23.8 10.88) scale(0.068 -0.068)">
+     <defs>
+      <path id="LinBiolinumO-49" d="M 666 2848 
+L 666 1280 
+C 666 800 653 346 602 0 
+L 614 -19 
+C 691 -6 864 0 941 0 
+C 1018 0 1190 -6 1267 -19 
+L 1280 0 
+C 1229 365 1216 800 1216 1280 
+L 1216 2848 
+C 1216 3328 1229 3789 1280 4128 
+L 1267 4147 
+C 1190 4134 1018 4128 941 4128 
+C 864 4128 691 4134 614 4147 
+L 602 4128 
+C 653 3763 666 3328 666 2848 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-50" d="M 1216 3616 
+C 1216 3802 1331 3898 1792 3898 
+C 2234 3898 2701 3776 2701 3014 
+C 2701 2278 2342 2042 1722 2042 
+C 1562 2042 1299 2061 1216 2106 
+L 1216 3616 
+z
+M 666 2848 
+L 666 1280 
+C 666 800 653 346 602 0 
+L 614 -19 
+C 691 -6 864 0 941 0 
+C 1018 0 1190 -6 1267 -19 
+L 1280 0 
+C 1229 365 1216 800 1216 1280 
+L 1216 1830 
+C 1357 1786 1530 1766 1754 1766 
+C 2918 1766 3322 2502 3322 3046 
+C 3322 3520 3021 4173 1837 4173 
+C 1670 4173 1133 4128 941 4128 
+C 864 4128 691 4134 614 4147 
+L 602 4128 
+C 653 3763 666 3328 666 2848 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-43" d="M 2432 4211 
+C 1350 4211 333 3277 333 2016 
+C 333 909 966 -64 2342 -64 
+C 2931 -64 3488 115 3917 634 
+C 3910 710 3898 851 3878 909 
+L 3834 928 
+C 3379 429 2995 262 2400 262 
+C 1587 262 992 1139 992 2138 
+C 992 3437 1818 3910 2342 3910 
+C 2918 3910 3386 3680 3648 3155 
+L 3725 3162 
+C 3744 3488 3770 3597 3840 3872 
+L 3827 3891 
+C 3827 3891 3213 4211 2432 4211 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-2c" d="M 307 282 
+C 358 64 448 26 653 -19 
+C 730 -19 838 -32 838 -186 
+C 838 -397 653 -576 339 -787 
+C 339 -851 378 -890 422 -922 
+C 768 -723 1088 -544 1088 -19 
+C 1088 390 909 563 678 653 
+L 653 653 
+C 454 570 365 474 307 307 
+L 307 282 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-66" d="M 634 2746 
+C 493 2746 346 2746 262 2758 
+C 218 2650 179 2592 122 2496 
+L 154 2451 
+C 269 2458 480 2464 627 2464 
+L 634 2464 
+L 634 1274 
+C 634 794 621 339 570 0 
+L 582 -19 
+C 659 -6 813 0 890 0 
+C 966 0 1120 -6 1197 -19 
+L 1210 0 
+C 1152 365 1146 794 1146 1274 
+L 1146 2464 
+L 1363 2464 
+C 1517 2464 1734 2458 1824 2451 
+C 1843 2554 1862 2618 1901 2714 
+L 1869 2758 
+C 1760 2752 1568 2746 1421 2746 
+L 1146 2746 
+L 1146 2803 
+C 1146 3034 1114 3366 1114 3482 
+C 1114 3834 1338 4077 1709 4077 
+C 1869 4077 2010 3981 2080 3853 
+L 2150 3859 
+C 2195 4032 2259 4243 2330 4384 
+L 2323 4403 
+C 2272 4435 2157 4467 2035 4467 
+C 1632 4467 1222 4275 986 3974 
+C 742 3667 634 3366 634 2995 
+L 634 2746 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-42"/>
+     <use xlink:href="#LinBiolinumO-2d" transform="translate(61.599991 0)"/>
+     <use xlink:href="#LinBiolinumO-49" transform="translate(94.899979 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(124.299973 0)"/>
+     <use xlink:href="#LinBiolinumO-43" transform="translate(180.199966 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(247.899948 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(269.899933 0)"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(294.899918 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(330.399902 0)"/>
+     <use xlink:href="#LinBiolinumO-66" transform="translate(375.69989 0)"/>
+     <use xlink:href="#LinBiolinumO-69" transform="translate(407.099884 0)"/>
+     <use xlink:href="#LinBiolinumO-6c" transform="translate(433.099869 0)"/>
+     <use xlink:href="#LinBiolinumO-6c" transform="translate(458.299866 0)"/>
+    </g>
+   </g>
+   <g id="line2d_74">
+    <path d="M 6.12 18.258 
+L 12.24 18.258 
+L 18.36 18.258 
+" style="fill: none; stroke-dasharray: 3.3,1.65; stroke-dashoffset: 0; stroke: #7fb2d9; stroke-width: 1.1"/>
+    <defs>
+     <path id="m911e5be1ae" d="M 0 1.8 
+C 0.477366 1.8 0.935244 1.610341 1.272792 1.272792 
+C 1.610341 0.935244 1.8 0.477366 1.8 0 
+C 1.8 -0.477366 1.610341 -0.935244 1.272792 -1.272792 
+C 0.935244 -1.610341 0.477366 -1.8 0 -1.8 
+C -0.477366 -1.8 -0.935244 -1.610341 -1.272792 -1.272792 
+C -1.610341 -0.935244 -1.8 -0.477366 -1.8 0 
+C -1.8 0.477366 -1.610341 0.935244 -1.272792 1.272792 
+C -0.935244 1.610341 -0.477366 1.8 0 1.8 
+z
+" style="stroke: #7fb2d9"/>
+    </defs>
+    <g>
+     <use xlink:href="#m911e5be1ae" x="12.24" y="18.258" style="fill: #ffffff; stroke: #7fb2d9"/>
+    </g>
+   </g>
+   <g id="text_43">
+    <!-- B-IPC, lockstep -->
+    <g transform="translate(23.8 20.638) scale(0.068 -0.068)">
+     <defs>
+      <path id="LinBiolinumO-6b" d="M 576 1280 
+C 576 800 563 339 518 0 
+L 531 -19 
+C 608 -6 755 0 832 0 
+C 909 0 1056 -6 1133 -19 
+L 1146 0 
+C 1094 365 1088 794 1088 1280 
+L 1088 1344 
+C 1139 1338 1293 1318 1350 1274 
+C 1766 838 1920 608 2355 -19 
+C 2451 -13 2669 0 2778 0 
+C 2880 0 3104 -13 3162 -19 
+L 3174 0 
+C 2694 499 2355 781 1747 1523 
+C 1997 1779 2624 2387 3040 2746 
+L 3027 2765 
+C 2906 2746 2554 2746 2381 2746 
+C 2099 2342 1619 1824 1370 1632 
+C 1286 1568 1171 1542 1088 1536 
+L 1088 3200 
+C 1088 3680 1114 3994 1146 4403 
+C 1146 4448 1126 4467 1088 4467 
+C 922 4403 787 4358 531 4339 
+L 518 4320 
+C 563 4045 576 3571 576 3085 
+L 576 1280 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-42"/>
+     <use xlink:href="#LinBiolinumO-2d" transform="translate(61.599991 0)"/>
+     <use xlink:href="#LinBiolinumO-49" transform="translate(94.899979 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(124.299973 0)"/>
+     <use xlink:href="#LinBiolinumO-43" transform="translate(180.199966 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(247.899948 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(269.899933 0)"/>
+     <use xlink:href="#LinBiolinumO-6c" transform="translate(294.899918 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(320.099915 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(370.099899 0)"/>
+     <use xlink:href="#LinBiolinumO-6b" transform="translate(412.999893 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(463.299881 0)"/>
+     <use xlink:href="#LinBiolinumO-74" transform="translate(502.899872 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(536.899857 0)"/>
+     <use xlink:href="#LinBiolinumO-70" transform="translate(582.199844 0)"/>
+    </g>
+   </g>
+   <g id="line2d_75">
+    <path d="M 76.466 8.5 
+L 82.586 8.5 
+L 88.706 8.5 
+" style="fill: none; stroke: #d55e00; stroke-width: 1.1; stroke-linecap: square"/>
+    <defs>
+     <path id="mfd32cef000" d="M -1.8 1.8 
+L 1.8 1.8 
+L 1.8 -1.8 
+L -1.8 -1.8 
+z
+" style="stroke: #d55e00; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#mfd32cef000" x="82.586" y="8.5" style="fill: #d55e00; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_44">
+    <!-- CGQIPC, one scene -->
+    <g transform="translate(94.146 10.88) scale(0.068 -0.068)">
+     <defs>
+      <path id="LinBiolinumO-47" d="M 3494 749 
+L 3494 461 
+C 3277 256 2899 218 2554 218 
+C 1414 218 992 1248 992 2093 
+C 992 3213 1613 3930 2477 3930 
+C 3053 3930 3546 3610 3834 3123 
+L 3910 3130 
+C 3930 3456 3968 3629 4038 3872 
+L 4026 3891 
+C 4026 3891 3347 4211 2566 4211 
+C 1466 4211 333 3437 333 2029 
+C 333 922 1120 -64 2406 -64 
+C 3149 -64 3674 147 4109 512 
+L 4109 531 
+C 4051 595 4045 768 4045 838 
+L 4045 877 
+C 4045 1357 4058 1626 4109 1965 
+L 4102 1984 
+C 4102 1984 3994 1965 3770 1965 
+C 3552 1965 3443 1984 3443 1984 
+L 3430 1965 
+C 3482 1600 3494 1229 3494 749 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-51" d="M 2272 3930 
+C 3174 3930 3750 3315 3750 1984 
+C 3750 838 3219 218 2490 218 
+C 1722 218 992 864 992 2093 
+C 992 3437 1658 3930 2272 3930 
+z
+M 3584 314 
+C 4102 691 4410 1325 4410 2106 
+C 4410 3373 3507 4211 2355 4211 
+C 1210 4211 333 3238 333 1984 
+C 333 723 1261 -64 2362 -64 
+C 2624 -64 2867 -26 3091 51 
+C 3923 -384 3872 -499 4582 -896 
+C 4704 -800 4954 -653 5184 -531 
+L 5184 -493 
+C 4480 -256 3955 109 3584 314 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-43"/>
+     <use xlink:href="#LinBiolinumO-47" transform="translate(67.699982 0)"/>
+     <use xlink:href="#LinBiolinumO-51" transform="translate(139.399963 0)"/>
+     <use xlink:href="#LinBiolinumO-49" transform="translate(213.499954 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(242.899948 0)"/>
+     <use xlink:href="#LinBiolinumO-43" transform="translate(298.799942 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(366.499924 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(388.499908 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(413.499893 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(463.499878 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(517.399872 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(562.69986 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(587.699844 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(627.299835 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(670.199829 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(715.499817 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(769.399811 0)"/>
+    </g>
+   </g>
+   <g id="line2d_76">
+    <g>
+     <use xlink:href="#m2e66701cb6" x="82.586" y="18.312187" style="fill: #ffffff; stroke: #d55e00; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_45">
+    <!-- CGQIPC, MPS (processes × environments) -->
+    <g transform="translate(94.146 20.692187) scale(0.068 -0.068)">
+     <defs>
+      <path id="LinBiolinumO-4d" d="M 1235 4237 
+C 1011 2944 659 1178 410 -19 
+C 480 0 544 0 621 0 
+C 691 0 742 0 813 -19 
+C 909 653 1126 2080 1280 3046 
+L 1312 3046 
+C 1792 2029 2246 992 2656 0 
+L 2778 0 
+C 3238 1050 3693 2022 4198 3027 
+L 4218 3021 
+C 4352 2016 4480 1037 4576 -19 
+C 4672 0 4794 0 4890 0 
+C 4986 0 5152 0 5248 -19 
+C 5018 1350 4826 2682 4646 4237 
+L 4486 4237 
+L 2931 1062 
+L 2880 1062 
+C 2374 2112 1914 3136 1446 4237 
+L 1235 4237 
+z
+" transform="scale(0.015625)"/>
+      <path id="LinBiolinumO-53" d="M 1549 218 
+C 1190 218 730 531 531 909 
+L 467 902 
+C 442 672 371 435 320 243 
+L 333 224 
+C 333 224 749 -64 1498 -64 
+C 2285 -64 2893 416 2893 1158 
+C 2893 1901 2259 2240 1747 2438 
+C 1421 2560 966 2746 966 3277 
+C 966 3507 1094 3763 1261 3853 
+C 1370 3910 1504 3930 1651 3930 
+C 2003 3930 2349 3654 2522 3258 
+L 2586 3264 
+C 2611 3494 2675 3712 2733 3904 
+L 2720 3923 
+C 2720 3923 2451 4211 1702 4211 
+C 1530 4211 1338 4179 1152 4102 
+C 774 3942 448 3571 448 3104 
+C 448 2432 1018 2118 1549 1894 
+C 1965 1722 2298 1510 2298 966 
+C 2298 486 1926 218 1549 218 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#LinBiolinumO-43"/>
+     <use xlink:href="#LinBiolinumO-47" transform="translate(67.699982 0)"/>
+     <use xlink:href="#LinBiolinumO-51" transform="translate(139.399963 0)"/>
+     <use xlink:href="#LinBiolinumO-49" transform="translate(213.499954 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(242.899948 0)"/>
+     <use xlink:href="#LinBiolinumO-43" transform="translate(298.799942 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(366.499924 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(388.499908 0)"/>
+     <use xlink:href="#LinBiolinumO-4d" transform="translate(413.499893 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(502.099884 0)"/>
+     <use xlink:href="#LinBiolinumO-53" transform="translate(557.999878 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(608.599869 0)"/>
+     <use xlink:href="#LinBiolinumO-28" transform="translate(633.599854 0)"/>
+     <use xlink:href="#LinBiolinumO-70" transform="translate(663.599838 0)"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(715.899826 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(751.399811 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(801.399796 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(844.299789 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(889.599777 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(929.199768 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(968.799759 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(1014.099747 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(1053.699738 0)"/>
+     <use xlink:href="#LinBiolinumO-d7" transform="translate(1078.699722 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(1131.399719 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(1156.399704 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(1201.699692 0)"/>
+     <use xlink:href="#LinBiolinumO-76" transform="translate(1255.599686 0)"/>
+     <use xlink:href="#LinBiolinumO-69" transform="translate(1301.799683 0)"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(1327.799667 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(1363.299652 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(1413.299637 0)"/>
+     <use xlink:href="#LinBiolinumO-6d" transform="translate(1467.199631 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(1547.899612 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(1593.1996 0)"/>
+     <use xlink:href="#LinBiolinumO-74" transform="translate(1647.099594 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(1681.099579 0)"/>
+     <use xlink:href="#LinBiolinumO-29" transform="translate(1720.69957 0)"/>
+    </g>
+   </g>
+   <g id="line2d_77">
+    <g>
+     <use xlink:href="#m7518b53d89" x="228.833813" y="8.5" style="fill: #ffffff; stroke: #0072b2; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_46">
+    <!-- B-IPC, refill, grown contact capacities -->
+    <g transform="translate(240.393813 10.88) scale(0.068 -0.068)">
+     <use xlink:href="#LinBiolinumO-42"/>
+     <use xlink:href="#LinBiolinumO-2d" transform="translate(61.599991 0)"/>
+     <use xlink:href="#LinBiolinumO-49" transform="translate(94.899979 0)"/>
+     <use xlink:href="#LinBiolinumO-50" transform="translate(124.299973 0)"/>
+     <use xlink:href="#LinBiolinumO-43" transform="translate(180.199966 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(247.899948 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(269.899933 0)"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(294.899918 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(330.399902 0)"/>
+     <use xlink:href="#LinBiolinumO-66" transform="translate(375.69989 0)"/>
+     <use xlink:href="#LinBiolinumO-69" transform="translate(407.099884 0)"/>
+     <use xlink:href="#LinBiolinumO-6c" transform="translate(433.099869 0)"/>
+     <use xlink:href="#LinBiolinumO-6c" transform="translate(458.299866 0)"/>
+     <use xlink:href="#LinBiolinumO-2c" transform="translate(483.499863 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(505.499847 0)"/>
+     <use xlink:href="#LinBiolinumO-67" transform="translate(530.499832 0)"/>
+     <use xlink:href="#LinBiolinumO-72" transform="translate(580.399826 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(615.899811 0)"/>
+     <use xlink:href="#LinBiolinumO-77" transform="translate(665.899796 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(738.099777 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(791.999771 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(816.999756 0)"/>
+     <use xlink:href="#LinBiolinumO-6f" transform="translate(859.89975 0)"/>
+     <use xlink:href="#LinBiolinumO-6e" transform="translate(909.899734 0)"/>
+     <use xlink:href="#LinBiolinumO-74" transform="translate(963.799728 0)"/>
+     <use xlink:href="#LinBiolinumO-61" transform="translate(997.799713 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(1045.899704 0)"/>
+     <use xlink:href="#LinBiolinumO-74" transform="translate(1088.799698 0)"/>
+     <use xlink:href="#LinBiolinumO-20" transform="translate(1122.799683 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(1147.799667 0)"/>
+     <use xlink:href="#LinBiolinumO-61" transform="translate(1190.699661 0)"/>
+     <use xlink:href="#LinBiolinumO-70" transform="translate(1238.799652 0)"/>
+     <use xlink:href="#LinBiolinumO-61" transform="translate(1291.09964 0)"/>
+     <use xlink:href="#LinBiolinumO-63" transform="translate(1339.199631 0)"/>
+     <use xlink:href="#LinBiolinumO-69" transform="translate(1382.099625 0)"/>
+     <use xlink:href="#LinBiolinumO-74" transform="translate(1408.099609 0)"/>
+     <use xlink:href="#LinBiolinumO-69" transform="translate(1442.099594 0)"/>
+     <use xlink:href="#LinBiolinumO-65" transform="translate(1468.099579 0)"/>
+     <use xlink:href="#LinBiolinumO-73" transform="translate(1513.399567 0)"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p976480a29a">
+   <rect x="29.664928" y="39.920673" width="135.690301" height="67.684009"/>
+  </clipPath>
+  <clipPath id="pda8cb0e4d7">
+   <rect x="198.020396" y="39.920673" width="135.690301" height="67.684009"/>
+  </clipPath>
+  <clipPath id="peab7c1b5ab">
+   <rect x="365.309459" y="39.920673" width="135.690301" height="67.684009"/>
+  </clipPath>
+ </defs>
+</svg>

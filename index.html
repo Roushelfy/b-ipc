@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts</title>
+<meta name="description" content="B-IPC is a GPU system that advances thousands of IPC simulations together under one principle: share structure, not decisions.">
+<link rel="canonical" href="https://roushelfy.github.io/b-ipc/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roushelfy.github.io/b-ipc/">
+<meta property="og:title" content="Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts">
+<meta property="og:description" content="B-IPC is a GPU system that advances thousands of IPC simulations together under one principle: share structure, not decisions.">
+<meta property="og:image" content="https://roushelfy.github.io/b-ipc/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rows of white robot arms, each folding a blue cloth: 2,048 rollouts of one cloth-folding policy at the same simulated moment.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://roushelfy.github.io/b-ipc/assets/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <h1 class="title">
+    <span class="title-main">Sharing Structure, Not Decisions</span>
+    <span class="title-sub">Batched Incremental Potential Contact for Robot Rollouts</span>
+  </h1>
+  <ul class="authors">
+    <li>Zhaofeng Luo<sup>1</sup></li>
+    <li>Xinyu Lu<sup>2</sup></li>
+    <li>Lalit Jayanti<sup>1</sup></li>
+    <li>Alexis Duburcq<sup>2</sup></li>
+    <li>Tsun-Hsuan Wang<sup>2</sup></li>
+    <li>Yi-Ling Qiao<sup>2</sup></li>
+    <li>Minchen Li<sup>1,2</sup></li>
+  </ul>
+  <p class="affiliations"><span><sup>1</sup>Carnegie Mellon University</span> <span><sup>2</sup>Genesis AI</span></p>
+  <nav class="buttons" aria-label="Paper links">
+    <a class="pill" href="https://arxiv.org/abs/2611.39802">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.75h8.5L19.25 7.5v13.75H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14.25 2.75V7.75h5M9 12h7M9 15.5h7M9 19h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Paper <span class="pill-note">arXiv</span></span>
+    </a>
+    <a class="pill" href="https://arxiv.org/pdf/2611.39802">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.5M7.25 10.5 12 15.25l4.75-4.75M4.5 17.5v3h15v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>PDF</span>
+    </a>
+    <span class="pill pill-off" role="link" aria-disabled="true" title="Code: coming soon">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Code <span class="pill-note">Coming soon</span></span>
+    </span>
+    <a class="pill" href="#bibtex">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H7.5A2.5 2.5 0 0 0 5 6.5v3A2.5 2.5 0 0 1 2.5 12 2.5 2.5 0 0 1 5 14.5v3A2.5 2.5 0 0 0 7.5 20H9M15 4h1.5A2.5 2.5 0 0 1 19 6.5v3a2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0-2.5 2.5v3a2.5 2.5 0 0 1-2.5 2.5H15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>BibTeX</span>
+    </a>
+  </nav>
+</header>
+
+<main>
+
+<figure class="wide teaser">
+  <video src="assets/video/teaser.mp4" poster="assets/poster/teaser.jpg" autoplay muted loop playsinline preload="auto"
+         width="960" height="540"
+         aria-label="A camera moves low over rows of white robot arms, each folding a blue cloth: 2,048 simulated rollouts shown at one instant."></video>
+  <figcaption>2,048 rollouts of one cloth-folding policy, all at the same simulated moment.</figcaption>
+</figure>
+
+<section class="wide stats" aria-label="Key numbers">
+  <div class="stat">
+    <p class="stat-num"><span class="stat-pre">up to</span>36,000</p>
+    <p class="stat-label">environment steps per second on one H100 GPU, under a strict convergence and intersection-free contract</p>
+  </div>
+  <div class="stat">
+    <p class="stat-num">4.9&ndash;10.0&times;</p>
+    <p class="stat-label">the throughput of the best multi-process configuration of a CUDA-graph implementation of libuipc</p>
+  </div>
+  <div class="stat">
+    <p class="stat-num">7.3&ndash;8.2&times;</p>
+    <p class="stat-label">the throughput of libuipc itself</p>
+  </div>
+</section>
+
+<section class="text" id="abstract">
+  <h2>Abstract</h2>
+  <p>Evaluating, training, and optimizing robot policies for deformable manipulation consumes enormous numbers of independent, contact-rich trajectories. Incremental potential contact (IPC) makes these trajectories robust, but every step nests Newton iterations, Krylov solves, and continuous collision detection, and this work differs from trajectory to trajectory. We present B-IPC, a GPU system that advances thousands of IPC simulations together under one principle: <em>share structure, not decisions</em>. Environments with repeated topology share one read-only template of connectivity, sparsity patterns, collision hierarchies, and preconditioner maps, and store their private values side by side in memory; each environment owns its Newton iterations, line search, Krylov recurrences, collision bounds, and physical clock, and a finished environment rejoins the batch at the next Newton round. Under a strict convergence and intersection-free contract, B-IPC sustains up to 36,000 environment steps per second on one H100 GPU, 4.9&ndash;10.0&times; the throughput of the best multi-process configuration of a CUDA-graph implementation of libuipc and 7.3&ndash;8.2&times; that of libuipc itself. The speedup combines fewer Newton iterations, because no environment waits for another&rsquo;s convergence test, with cheaper iterations, because all environments form one wide batch over a shared template; giving a conventional tiled solver per-environment convergence decisions alone closes only a small fraction of the gap. In our tests, batching perturbs trajectories and task outcomes no more than rerunning an environment alone does. The gains are largest for small deformable environments that progress at different rates, vanish when one environment fills the GPU, and carry over to policy evaluation, trajectory optimization, and reinforcement learning, which run under each task&rsquo;s iteration budgets instead of the strict contract.</p>
+</section>
+
+<section class="text" id="idea">
+  <h2>Share structure, not decisions</h2>
+  <figure class="schematic">
+    <img src="assets/fig/design_space.svg" width="640" height="557"
+         alt="Three timelines of four environments over the same time. (a) Independent solvers: blocks separated by gaps. (b) Lockstep batch: many slots hatched as waiting; 24 steps completed. (c) B-IPC: all slots filled; 36 steps completed.">
+    <figcaption>Three ways to execute a batch whose Newton iteration counts differ per step, over the same time (shades mark consecutive physical steps). (a) Independent solvers keep decisions private but duplicate structure and issue small launches, drawn as gaps of arbitrary width, so (a) gives no step count. (b) A lockstep batch issues large launches but every environment waits for the slowest one. (c) B-IPC pools stages, keeps decisions private, and refills finished environments at the next Newton round.</figcaption>
+  </figure>
+  <div class="idea-cards">
+    <div class="idea-card">
+      <h3>Stored once</h3>
+      <p>one read-only template of the structure all environments share</p>
+    </div>
+    <div class="idea-card">
+      <h3>Kept private</h3>
+      <p>each environment&rsquo;s state, Newton iterations, line search and clock</p>
+    </div>
+    <div class="idea-card">
+      <h3>No waiting</h3>
+      <p>an environment that finishes a step starts its next one at the next Newton round</p>
+    </div>
+  </div>
+  <p class="why"><span class="tag">Why</span> At the same instant, the 2,048 rollouts of one batch need between two and six Newton iterations per step.</p>
+</section>
+
+<section id="results">
+  <div class="text">
+    <h2>Results</h2>
+  </div>
+  <figure class="wide plot">
+    <div class="plot-scroll" tabindex="0" role="group" aria-label="Throughput figure; scrolls sideways on narrow screens">
+      <img src="assets/fig/scaling.svg" width="1100" height="291"
+           alt="Three log-log plots, (a) block press, (b) cloth press and (c) Franka cloth fold, of environment steps per second against batch size. B-IPC curves rise to a maximum near batch size 2,048 to 4,096, far above the CGQIPC curves, which saturate before batch size 128. Arrows mark the ratios 8.4×, 10.0× and 4.9×.">
+    </div>
+    <figcaption class="text"><strong>B-IPC scales to thousands of environments.</strong> Strictly completed environment steps per second versus the total number of resident environments on an H100 (log&ndash;log). Squares are the multi-process configurations of the CUDA-graph implementation of libuipc (CGQIPC in the plot), plotted at their total batch; labels name the best one (processes&times;environments per process). Arrows mark the ratio between the best B-IPC configuration and the best configuration of the CUDA-graph implementation. In (c), preset contact capacities do not fit at <i>B</i>&nbsp;=&nbsp;4,096, so that point uses grown ones.</figcaption>
+  </figure>
+  <div class="text">
+    <p>The speedup combines fewer Newton iterations, because no environment waits for another&rsquo;s convergence test, with cheaper iterations, because all environments form one wide batch over a shared template. Giving a conventional tiled solver per-environment convergence decisions alone closes only a small fraction of the gap.</p>
+    <p class="why"><span class="tag">Limits</span> The gains are largest for small deformable environments that progress at different rates, shrink on self-contact-dominated workloads, and vanish once a single environment fills the GPU.</p>
+  </div>
+</section>
+
+<section id="robot-learning">
+  <div class="text">
+    <h2>Robot learning</h2>
+    <p>The gains carry over to policy evaluation, trajectory optimization, and reinforcement learning, which run under each task&rsquo;s iteration budgets instead of the strict contract. Each number compares B-IPC with the CUDA-graph implementation of libuipc on the same task, end to end, on an H100.</p>
+  </div>
+  <div class="wide cards">
+    <article class="card">
+      <video data-inview src="assets/video/pick_cube.mp4" poster="assets/poster/pick_cube.jpg" muted loop playsinline controls preload="metadata"
+             width="720" height="406" aria-label="A white robot arm reaches down, grasps a small red cube and lifts it."></video>
+      <h3>Policy evaluation</h3>
+      <p class="card-num">6.4&ndash;12.7&times;</p>
+      <p class="card-scope">more episodes per second for three frozen policies with inexpensive observations: pick cube, peg insertion, and cable routing. Success rates agree within 1.1 percentage points.</p>
+      <p class="card-clip">Clip: pick cube, <span class="nw">B-IPC</span>.</p>
+    </article>
+    <article class="card">
+      <video data-inview src="assets/video/rope_gathering.mp4" poster="assets/poster/rope_gathering.jpg" muted loop playsinline controls preload="metadata"
+             width="720" height="406" aria-label="An orange rope sweeps five small coloured cubes through a gap between two walls into a target zone."></video>
+      <h3>Trajectory optimization</h3>
+      <p class="card-num">3.7&ndash;7.5&times; <span class="card-unit">sooner</span></p>
+      <p class="card-scope">to the target over paired independent searches with CEM or CMA-ES, on rope gathering, a narrow-gate slingshot, and three-ring wiring.</p>
+      <p class="card-clip">Clip: rope gathering, <span class="nw">B-IPC</span>.</p>
+    </article>
+    <article class="card">
+      <video data-inview src="assets/video/ppo_cloth_fold.mp4" poster="assets/poster/ppo_cloth_fold.jpg" muted loop playsinline controls preload="metadata"
+             width="720" height="406" aria-label="A white robot arm grasps a blue cloth on the floor and folds it over."></video>
+      <h3>Reinforcement learning</h3>
+      <p class="card-num">6.9&times; <span class="card-and">and</span> 3.2&times; <span class="card-unit">sooner</span></p>
+      <p class="card-scope">to sustained 90% success with PPO, on pick cube and cloth fold (median over five seeds).</p>
+      <p class="card-clip">Clip: the PPO cloth-fold policy of the teaser, <span class="nw">B-IPC</span>, <span class="nw">playback 2&times;</span>.</p>
+    </article>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="text">
+    <h2>Gallery</h2>
+    <p>Complete rollouts, path-traced from simulated states. Clips play in real time unless marked.</p>
+  </div>
+  <div class="wide gallery">
+    <figure>
+      <video data-inview src="assets/video/block_press.mp4" poster="assets/poster/block_press.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="An orange pusher presses a soft blue block, drags it and releases it."></video>
+      <figcaption><strong>Block press</strong> · benchmark · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/cloth_press.mp4" poster="assets/poster/cloth_press.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A red block presses a blue cloth on a table, drags it and lifts off."></video>
+      <figcaption><strong>Cloth press</strong> · benchmark · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/franka_fold.mp4" poster="assets/poster/franka_fold.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A white Franka robot arm folds a blue cloth on a box."></video>
+      <figcaption><strong>Franka cloth fold</strong> · benchmark · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/cloth_drop.mp4" poster="assets/poster/cloth_drop.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A blue cloth held vertically drops onto the ground and folds over itself."></video>
+      <figcaption><strong>Cloth drop</strong> · stress test · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/peg_insertion.mp4" poster="assets/poster/peg_insertion.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A dark grey robot arm picks up a small red peg and inserts it into a hole."></video>
+      <figcaption><strong>Peg insertion</strong> · policy evaluation · <span class="nw">B-IPC</span> · <span class="nw">playback 3&times;</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/cable_routing.mp4" poster="assets/poster/cable_routing.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A dark robot arm picks up an orange cable and routes it between posts."></video>
+      <figcaption><strong>Cable routing</strong> · policy evaluation · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/ring_wiring.mp4" poster="assets/poster/ring_wiring.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="An orange rope is pulled through three dark rings in turn."></video>
+      <figcaption><strong>3D ring wiring</strong> · trajectory optimization · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/slingshot.mp4" poster="assets/poster/slingshot.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="An elastic band launches a small blue ball through a narrow gate into a box."></video>
+      <figcaption><strong>Narrow-gate slingshot</strong> · trajectory optimization · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+    <figure>
+      <video data-inview src="assets/video/stacked_cloths.mp4" poster="assets/poster/stacked_cloths.jpg" muted loop playsinline controls preload="metadata" width="720" height="406"
+             aria-label="A dark block presses two stacked cloths, an orange one on a blue one, and lifts off."></video>
+      <figcaption><strong>Two stacked cloths pressed by a block</strong> · <span class="nw">B-IPC</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="text" id="bibtex">
+  <h2>BibTeX</h2>
+  <div class="bib">
+    <button type="button" class="copy" data-copy="bibtex-entry">Copy</button>
+<pre id="bibtex-entry"><code>@misc{luo2026sharing,
+  title         = {Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts},
+  author        = {Luo, Zhaofeng and Lu, Xinyu and Jayanti, Lalit and Duburcq, Alexis and Wang, Tsun-Hsuan and Qiao, Yi-Ling and Li, Minchen},
+  year          = {2026},
+  eprint        = {2611.39802},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO}
+}</code></pre>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Code will be released soon.</p>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
